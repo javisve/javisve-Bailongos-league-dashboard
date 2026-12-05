@@ -1,11 +1,11 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-04T11:31:24.861214+00:00",
+  "updatedAt": "2026-12-05T04:20:20.553105+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
     "totalManagers": 8,
-    "totalPlayersOwned": 139,
-    "totalMarketValue": 744910000
+    "totalPlayersOwned": 138,
+    "totalMarketValue": 744760000
   },
   "standings": [
     {
@@ -66,17 +66,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 20000,
           "purchasePrice": 830000,
           "purchaseDate": 1795327674,
-          "points": 46,
+          "points": 49,
           "fitness": [
+            3,
             4,
             11,
             null,
-            0,
-            4
+            0
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 41.82,
+          "ptsPerMillion": 44.55,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -385,16 +385,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 0,
           "purchasePrice": 570000,
           "purchaseDate": 1795241098,
-          "points": 8,
+          "points": 9,
           "fitness": [
             1,
-            3,
+            null,
             1,
-            3
+            3,
+            1
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.94,
+          "ptsPerMillion": 13.43,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -635,11 +636,11 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1792818492,
           "points": 60,
           "fitness": [
+            null,
+            null,
             7,
             4,
-            7,
-            15,
-            5
+            7
           ],
           "status": "ok",
           "statusInfo": null,
@@ -1259,17 +1260,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 60000,
           "purchasePrice": 2850000,
           "purchaseDate": 1796191515,
-          "points": 76,
+          "points": 79,
           "fitness": [
+            3,
+            null,
             7,
             2,
-            2,
-            10,
-            1
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 26.39,
+          "ptsPerMillion": 27.43,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1288,17 +1289,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 10000,
           "purchasePrice": 4933927,
           "purchaseDate": 1795673145,
-          "points": 78,
+          "points": 86,
           "fitness": [
+            8,
+            null,
             null,
             13,
-            2,
-            2,
-            3
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 16.18,
+          "ptsPerMillion": 17.84,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1827,17 +1828,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -20000,
           "purchasePrice": 2300000,
           "purchaseDate": 1786894720,
-          "points": 53,
+          "points": 60,
           "fitness": [
+            7,
+            null,
             2,
             2,
-            3,
-            5,
-            5
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 23.04,
+          "ptsPerMillion": 26.09,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -1856,17 +1857,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 20000,
           "purchasePrice": 3630000,
           "purchaseDate": 1786894720,
-          "points": 66,
+          "points": 71,
           "fitness": [
+            5,
             8,
             1,
             4,
-            -4,
-            6
+            -4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 18.18,
+          "ptsPerMillion": 19.56,
           "negativeMatches": 1,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2424,18 +2425,18 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 50000,
           "purchasePrice": 4688001,
           "purchaseDate": 1795241098,
-          "points": 64,
+          "points": 63,
           "fitness": [
+            -1,
+            null,
             6,
             5,
-            9,
-            7,
-            6
+            9
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 15.13,
-          "negativeMatches": 0,
+          "ptsPerMillion": 14.89,
+          "negativeMatches": 1,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
         },
@@ -2569,17 +2570,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 90000,
           "purchasePrice": 3570000,
           "purchaseDate": 1786894720,
-          "points": 74,
+          "points": 83,
           "fitness": [
+            9,
+            null,
             14,
             13,
-            2,
-            3,
-            4
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 20.73,
+          "ptsPerMillion": 23.25,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2656,8 +2657,9 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 3999000,
           "purchaseDate": 1796105153,
-          "points": 19,
+          "points": 23,
           "fitness": [
+            4,
             3,
             6,
             4,
@@ -2665,7 +2667,7 @@ window.BIWENGER_COMMUNITY_DATA = {
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 6.83,
+          "ptsPerMillion": 8.27,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2738,8 +2740,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             "injured",
             "injured"
           ],
-          "status": "doubt",
-          "statusInfo": "Cuerpo libre articular en su rodilla derecha.",
+          "status": "injured",
+          "statusInfo": "Cuerpo libre articular en su rodilla derecha. Retorno estimado: Mediados de Diciembre.",
           "ptsPerMillion": 29.73,
           "negativeMatches": 0,
           "ownerId": 14319257,
@@ -3275,10 +3277,10 @@ window.BIWENGER_COMMUNITY_DATA = {
       "icon": "https://cdn.biwenger.com/i/u/14293127.png?v=90",
       "position": 7,
       "points": 638,
-      "squadValue": 77190000,
-      "playerCount": 15,
-      "avgPointsPerPlayer": 42.53,
-      "transfersCount": 92,
+      "squadValue": 77040000,
+      "playerCount": 14,
+      "avgPointsPerPlayer": 45.57,
+      "transfersCount": 93,
       "dominantClub": {
         "name": "Elche",
         "count": 2
@@ -3425,35 +3427,6 @@ window.BIWENGER_COMMUNITY_DATA = {
           "status": "ok",
           "statusInfo": null,
           "ptsPerMillion": 31.58,
-          "negativeMatches": 0,
-          "ownerId": 14293127,
-          "ownerName": "Mourinho’s Revenge"
-        },
-        {
-          "id": 30507,
-          "name": "Benavidez",
-          "slug": "carlos-benavidez",
-          "photoUrl": "https://cdn.biwenger.com/i/p/30507.png",
-          "teamId": 91,
-          "teamName": "Alavés",
-          "positionId": 3,
-          "positionName": "Centrocampista",
-          "positionShort": "MC",
-          "price": 150000,
-          "priceIncrement": 0,
-          "purchasePrice": 155000,
-          "purchaseDate": 1792213500,
-          "points": 19,
-          "fitness": [
-            "injured",
-            null,
-            4,
-            3,
-            null
-          ],
-          "status": "doubt",
-          "statusInfo": "Pequeñas molestias en el aductor.",
-          "ptsPerMillion": 126.67,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3646,17 +3619,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 50000,
           "purchasePrice": 811000,
           "purchaseDate": 1795068323,
-          "points": 32,
+          "points": 33,
           "fitness": [
-            5,
-            5,
-            6,
+            1,
             null,
-            2
+            5,
+            5,
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 25.81,
+          "ptsPerMillion": 26.61,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -4229,9 +4202,9 @@ window.BIWENGER_COMMUNITY_DATA = {
       "title": "El Chollo de la Liga",
       "badge": "🏷️",
       "description": "Jugador de bajo coste y gran rendimiento en puntos",
-      "player": "Benavidez",
-      "owner": "Mourinho’s Revenge",
-      "value": "19 pts / 150.000 €"
+      "player": "Aihen",
+      "owner": "Cornellius",
+      "value": "17 pts / 220.000 €"
     },
     "elPozo": {
       "title": "El Pozo sin Fondo",
@@ -4545,35 +4518,6 @@ window.BIWENGER_COMMUNITY_DATA = {
   ],
   "top5PtsPerMillion": [
     {
-      "id": 30507,
-      "name": "Benavidez",
-      "slug": "carlos-benavidez",
-      "photoUrl": "https://cdn.biwenger.com/i/p/30507.png",
-      "teamId": 91,
-      "teamName": "Alavés",
-      "positionId": 3,
-      "positionName": "Centrocampista",
-      "positionShort": "MC",
-      "price": 150000,
-      "priceIncrement": 0,
-      "purchasePrice": 155000,
-      "purchaseDate": 1792213500,
-      "points": 19,
-      "fitness": [
-        "injured",
-        null,
-        4,
-        3,
-        null
-      ],
-      "status": "doubt",
-      "statusInfo": "Pequeñas molestias en el aductor.",
-      "ptsPerMillion": 126.67,
-      "negativeMatches": 0,
-      "ownerId": 14293127,
-      "ownerName": "Mourinho’s Revenge"
-    },
-    {
       "id": 17200,
       "name": "Aihen",
       "slug": "aihen-munoz",
@@ -4659,6 +4603,35 @@ window.BIWENGER_COMMUNITY_DATA = {
       "negativeMatches": 0,
       "ownerId": 14295617,
       "ownerName": "Cornellius"
+    },
+    {
+      "id": 1876,
+      "name": "Denis Suárez",
+      "slug": "denis-suarez",
+      "photoUrl": "https://cdn.biwenger.com/i/p/1876.png",
+      "teamId": 91,
+      "teamName": "Alavés",
+      "positionId": 3,
+      "positionName": "Centrocampista",
+      "positionShort": "MC",
+      "price": 1100000,
+      "priceIncrement": 20000,
+      "purchasePrice": 830000,
+      "purchaseDate": 1795327674,
+      "points": 49,
+      "fitness": [
+        3,
+        4,
+        11,
+        null,
+        0
+      ],
+      "status": "ok",
+      "statusInfo": null,
+      "ptsPerMillion": 44.55,
+      "negativeMatches": 0,
+      "ownerId": 14295893,
+      "ownerName": "Recreativo de Juerga"
     },
     {
       "id": 37733,
