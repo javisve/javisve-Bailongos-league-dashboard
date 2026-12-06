@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-05T16:20:22.228571+00:00",
+  "updatedAt": "2026-12-06T03:55:18.263753+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -37,17 +37,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 160000,
           "purchasePrice": 17201120,
           "purchaseDate": 1795154841,
-          "points": 91,
+          "points": 98,
           "fitness": [
             7,
             7,
+            7,
             "doubt",
-            "injured",
-            5
+            "injured"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 6.48,
+          "ptsPerMillion": 6.98,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -153,17 +153,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 0,
           "purchasePrice": 7192320,
           "purchaseDate": 1791608706,
-          "points": 68,
+          "points": 73,
           "fitness": [
+            5,
             3,
             10,
             -2,
-            4,
-            5
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.19,
+          "ptsPerMillion": 13.08,
           "negativeMatches": 1,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -240,17 +240,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 120000,
           "purchasePrice": 16762750,
           "purchaseDate": 1789189446,
-          "points": 111,
+          "points": 115,
           "fitness": [
+            4,
             7,
             11,
             10,
-            7,
-            6
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 6.56,
+          "ptsPerMillion": 6.8,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -298,17 +298,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 130000,
           "purchasePrice": 17400000,
           "purchaseDate": 1787115842,
-          "points": 179,
+          "points": 196,
           "fitness": [
+            17,
             9,
             21,
             4,
-            1,
-            16
+            1
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.19,
+          "ptsPerMillion": 7.87,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -327,17 +327,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -60000,
           "purchasePrice": 3120000,
           "purchaseDate": 1792559178,
-          "points": 49,
+          "points": 51,
           "fitness": [
+            2,
             2,
             4,
             null,
-            4,
-            3
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 14.85,
+          "ptsPerMillion": 15.45,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -443,17 +443,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 70000,
           "purchasePrice": 7790000,
           "purchaseDate": 1787374967,
-          "points": 78,
+          "points": 85,
           "fitness": [
+            7,
             4,
             2,
             3,
-            1,
-            4
+            1
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.4,
+          "ptsPerMillion": 13.51,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -518,18 +518,18 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 40000,
           "purchasePrice": 6530010,
           "purchaseDate": 1787029527,
-          "points": 44,
+          "points": 50,
           "fitness": [
+            6,
             7,
             7,
             5,
-            7,
-            -1
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.49,
-          "negativeMatches": 1,
+          "ptsPerMillion": 13.05,
+          "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
         },
@@ -579,10 +579,10 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 60,
           "fitness": [
             null,
-            null,
             7,
             4,
-            7
+            7,
+            15
           ],
           "status": "ok",
           "statusInfo": null,
@@ -666,10 +666,10 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 31,
           "fitness": [
             "injured",
+            "injured",
             6,
             7,
-            6,
-            10
+            6
           ],
           "status": "injured",
           "statusInfo": "Lesión en el gemelo interno de la pierna izquierda. Retorno estimado: Mediados de Enero.",
@@ -1040,17 +1040,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -50000,
           "purchasePrice": 1901000,
           "purchaseDate": 1795413961,
-          "points": 41,
+          "points": 43,
           "fitness": [
+            2,
             1,
             3,
             7,
-            "doubt",
-            6
+            "doubt"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 15.53,
+          "ptsPerMillion": 16.29,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -1173,17 +1173,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 10000,
           "purchasePrice": 4296060,
           "purchaseDate": 1795673145,
-          "points": 49,
+          "points": 51,
           "fitness": [
             2,
             2,
-            6,
             2,
-            6
+            6,
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.19,
+          "ptsPerMillion": 11.64,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1205,10 +1205,10 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 79,
           "fitness": [
             3,
-            null,
             7,
             2,
-            2
+            2,
+            10
           ],
           "status": "ok",
           "statusInfo": null,
@@ -1235,8 +1235,8 @@ window.BIWENGER_COMMUNITY_DATA = {
           "fitness": [
             8,
             null,
-            null,
             13,
+            2,
             2
           ],
           "status": "doubt",
@@ -1434,17 +1434,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 3460000,
           "purchaseDate": 1794809144,
-          "points": 48,
+          "points": 56,
           "fitness": [
+            8,
             7,
             5,
             4,
-            10,
-            "doubt"
+            10
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.31,
+          "ptsPerMillion": 14.36,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1463,18 +1463,18 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 40000,
           "purchasePrice": 6619301,
           "purchaseDate": 1794895509,
-          "points": 78,
+          "points": 90,
           "fitness": [
+            12,
             3,
             7,
             10,
-            "sanctioned",
-            -1
+            "sanctioned"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 10.85,
-          "negativeMatches": 1,
+          "ptsPerMillion": 12.52,
+          "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
         },
@@ -1521,17 +1521,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 3245092,
           "purchaseDate": 1794809144,
-          "points": 52,
+          "points": 57,
           "fitness": [
+            5,
             1,
             10,
             12,
-            0,
-            5
+            0
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 13.03,
+          "ptsPerMillion": 14.29,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1741,18 +1741,18 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 2410000,
           "purchaseDate": 1786894720,
-          "points": 45,
+          "points": 50,
           "fitness": [
+            5,
             5,
             7,
             3,
-            "sanctioned",
-            -1
+            "sanctioned"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 18.67,
-          "negativeMatches": 1,
+          "ptsPerMillion": 20.75,
+          "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
         },
@@ -1773,10 +1773,10 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 60,
           "fitness": [
             7,
-            null,
             2,
             2,
-            3
+            3,
+            5
           ],
           "status": "ok",
           "statusInfo": null,
@@ -1802,15 +1802,15 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 71,
           "fitness": [
             5,
-            null,
             8,
             1,
-            4
+            4,
+            -4
           ],
           "status": "ok",
           "statusInfo": null,
           "ptsPerMillion": 19.45,
-          "negativeMatches": 0,
+          "negativeMatches": 1,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
         },
@@ -1859,11 +1859,11 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1787115843,
           "points": 177,
           "fitness": [
+            "injured",
             14,
             16,
             8,
-            8,
-            19
+            8
           ],
           "status": "injured",
           "statusInfo": "Pequeña lesión en el bíceps femoral del muslo derecho. Retorno estimado: Principios de Enero.",
@@ -1886,17 +1886,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -40000,
           "purchasePrice": 3860000,
           "purchaseDate": 1787461488,
-          "points": 46,
+          "points": 47,
           "fitness": [
+            1,
             3,
             5,
             8,
-            null,
-            4
+            null
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 18.18,
+          "ptsPerMillion": 18.58,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -1944,17 +1944,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 70000,
           "purchasePrice": 4000000,
           "purchaseDate": 1788930222,
-          "points": 84,
+          "points": 95,
           "fitness": [
+            11,
             1,
             9,
             7,
-            7,
-            10
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.41,
+          "ptsPerMillion": 12.91,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -1973,17 +1973,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -120000,
           "purchasePrice": 2100000,
           "purchaseDate": 1792908388,
-          "points": 45,
+          "points": 48,
           "fitness": [
+            3,
             "doubt",
             2,
             1,
-            9,
-            3
+            9
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.33,
+          "ptsPerMillion": 13.15,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2002,17 +2002,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -20000,
           "purchasePrice": 3120000,
           "purchaseDate": 1788066455,
-          "points": 72,
+          "points": 79,
           "fitness": [
+            7,
             3,
             7,
             1,
-            3,
-            "doubt"
+            3
           ],
           "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 18.46,
+          "ptsPerMillion": 20.26,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2164,17 +2164,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 9999001,
           "purchaseDate": 1792731950,
-          "points": 76,
+          "points": 83,
           "fitness": [
+            7,
             2,
             6,
             12,
-            null,
-            3
+            null
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.08,
+          "ptsPerMillion": 7.73,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2195,11 +2195,11 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1794722784,
           "points": 62,
           "fitness": [
+            null,
             2,
             4,
             4,
-            6,
-            5
+            6
           ],
           "status": "ok",
           "statusInfo": null,
@@ -2280,17 +2280,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 50000,
           "purchasePrice": 2940000,
           "purchaseDate": 1786894720,
-          "points": 57,
+          "points": 60,
           "fitness": [
+            3,
             6,
             6,
             4,
-            -2,
-            6
+            -2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 19.39,
+          "ptsPerMillion": 20.41,
           "negativeMatches": 1,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2370,10 +2370,10 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 63,
           "fitness": [
             -1,
-            null,
             6,
             5,
-            9
+            9,
+            7
           ],
           "status": "sanctioned",
           "statusInfo": "Roja directa.",
@@ -2456,14 +2456,14 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1790140001,
           "points": 60,
           "fitness": [
+            "doubt",
             3,
             1,
             7,
-            6,
-            2
+            6
           ],
-          "status": "injured",
-          "statusInfo": "Hiperextensión en su rodilla derecha. Retorno estimado: Mediados de Diciembre.",
+          "status": "doubt",
+          "statusInfo": "Hiperextensión en su rodilla derecha.",
           "ptsPerMillion": 19.8,
           "negativeMatches": 0,
           "ownerId": 14295466,
@@ -2483,17 +2483,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -10000,
           "purchasePrice": 970000,
           "purchaseDate": 1792645648,
-          "points": 46,
+          "points": 51,
           "fitness": [
+            5,
             3,
             4,
             1,
-            2,
-            7
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 34.59,
+          "ptsPerMillion": 38.35,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2645,17 +2645,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 8560000,
           "purchaseDate": 1788411963,
-          "points": 61,
+          "points": 67,
           "fitness": [
+            6,
             5,
             4,
             4,
-            3,
-            "doubt"
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 9.92,
+          "ptsPerMillion": 10.89,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2677,13 +2677,13 @@ window.BIWENGER_COMMUNITY_DATA = {
           "points": 44,
           "fitness": [
             "doubt",
-            "injured",
             "doubt",
             "injured",
+            "doubt",
             "injured"
           ],
-          "status": "injured",
-          "statusInfo": "Cuerpo libre articular en su rodilla derecha. Retorno estimado: Mediados de Diciembre.",
+          "status": "doubt",
+          "statusInfo": "Cuerpo libre articular en su rodilla derecha.",
           "ptsPerMillion": 29.93,
           "negativeMatches": 0,
           "ownerId": 14319257,
@@ -2703,17 +2703,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -40000,
           "purchasePrice": 3620010,
           "purchaseDate": 1793599505,
-          "points": 56,
+          "points": 58,
           "fitness": [
+            2,
             2,
             -4,
             -2,
-            8,
-            1
+            8
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 21.46,
+          "ptsPerMillion": 22.22,
           "negativeMatches": 2,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2761,17 +2761,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 50000,
           "purchasePrice": 3250699,
           "purchaseDate": 1791695021,
-          "points": 45,
+          "points": 49,
           "fitness": [
+            4,
             6,
             6,
             3,
-            "doubt",
             "doubt"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 14.29,
+          "ptsPerMillion": 15.56,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2877,17 +2877,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 20000,
           "purchasePrice": 10210000,
           "purchaseDate": 1794463547,
-          "points": 66,
+          "points": 71,
           "fitness": [
+            5,
             7,
             3,
             null,
-            6,
-            7
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.12,
+          "ptsPerMillion": 8.73,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2935,17 +2935,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 200000,
           "purchasePrice": 12390000,
           "purchaseDate": 1791003903,
-          "points": 92,
+          "points": 97,
           "fitness": [
+            5,
             9,
             13,
             6,
-            "doubt",
-            "injured"
+            "doubt"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.57,
+          "ptsPerMillion": 9.04,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3051,17 +3051,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 90000,
           "purchasePrice": 15270000,
           "purchaseDate": 1794117916,
-          "points": 90,
+          "points": 101,
           "fitness": [
+            11,
             3,
             10,
             6,
-            3,
-            13
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.48,
+          "ptsPerMillion": 8.39,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3138,17 +3138,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 10000,
           "purchasePrice": 1550010,
           "purchaseDate": 1795932362,
-          "points": 40,
+          "points": 44,
           "fitness": [
+            4,
             7,
             4,
             3,
-            3,
-            6
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 24.69,
+          "ptsPerMillion": 27.16,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3667,11 +3667,11 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1786894720,
           "points": 17,
           "fitness": [
+            null,
             1,
             null,
             4,
-            3,
-            null
+            3
           ],
           "status": "ok",
           "statusInfo": null,
@@ -3725,11 +3725,11 @@ window.BIWENGER_COMMUNITY_DATA = {
           "purchaseDate": 1793599504,
           "points": 98,
           "fitness": [
+            "sanctioned",
             4,
             1,
             3,
-            6,
-            3
+            6
           ],
           "status": "ok",
           "statusInfo": null,
@@ -3752,18 +3752,18 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 70000,
           "purchasePrice": 4780000,
           "purchaseDate": 1786894720,
-          "points": 56,
+          "points": 70,
           "fitness": [
+            14,
             11,
             5,
             5,
-            17,
-            -1
+            17
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.72,
-          "negativeMatches": 1,
+          "ptsPerMillion": 14.64,
+          "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
         },
@@ -3781,7 +3781,7 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 20000,
           "purchasePrice": 6000000,
           "purchaseDate": 1789016654,
-          "points": 42,
+          "points": 45,
           "fitness": [
             3,
             3,
@@ -3791,7 +3791,7 @@ window.BIWENGER_COMMUNITY_DATA = {
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 9.42,
+          "ptsPerMillion": 10.09,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3810,17 +3810,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 30000,
           "purchasePrice": 3210000,
           "purchaseDate": 1786894720,
-          "points": 73,
+          "points": 76,
           "fitness": [
+            3,
+            null,
             9,
             6,
-            4,
-            4,
-            3
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 22.74,
+          "ptsPerMillion": 23.68,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3839,17 +3839,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -10000,
           "purchasePrice": 1280000,
           "purchaseDate": 1786894720,
-          "points": 34,
+          "points": 40,
           "fitness": [
+            6,
             4,
             2,
             7,
-            4,
-            3
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 26.56,
+          "ptsPerMillion": 31.25,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3868,17 +3868,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": 150000,
           "purchasePrice": 16000000,
           "purchaseDate": 1787289138,
-          "points": 114,
+          "points": 122,
           "fitness": [
+            8,
             "sanctioned",
             "sanctioned",
             5,
-            19,
-            17
+            19
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.17,
+          "ptsPerMillion": 7.67,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3926,17 +3926,17 @@ window.BIWENGER_COMMUNITY_DATA = {
           "priceIncrement": -30000,
           "purchasePrice": 2970000,
           "purchaseDate": 1786894720,
-          "points": 56,
+          "points": 61,
           "fitness": [
+            5,
             3,
             2,
             3,
-            3,
-            13
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 18.86,
+          "ptsPerMillion": 20.54,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -4023,7 +4023,7 @@ window.BIWENGER_COMMUNITY_DATA = {
       "description": "Mejor jugador de la liga",
       "manager": "Recreativo de Juerga",
       "player": "Raphinha",
-      "value": "179 pts"
+      "value": "196 pts"
     },
     "maquinaFichar": {
       "title": "La Máquina de Fichar",
@@ -4123,11 +4123,11 @@ window.BIWENGER_COMMUNITY_DATA = {
       "purchaseDate": 1787115843,
       "points": 177,
       "fitness": [
+        "injured",
         14,
         16,
         8,
-        8,
-        19
+        8
       ],
       "status": "injured",
       "statusInfo": "Pequeña lesión en el bíceps femoral del muslo derecho. Retorno estimado: Principios de Enero.",
@@ -4150,17 +4150,17 @@ window.BIWENGER_COMMUNITY_DATA = {
       "priceIncrement": 130000,
       "purchasePrice": 17400000,
       "purchaseDate": 1787115842,
-      "points": 179,
+      "points": 196,
       "fitness": [
+        17,
         9,
         21,
         4,
-        1,
-        16
+        1
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 7.19,
+      "ptsPerMillion": 7.87,
       "negativeMatches": 0,
       "ownerId": 14295893,
       "ownerName": "Recreativo de Juerga"
@@ -4239,17 +4239,17 @@ window.BIWENGER_COMMUNITY_DATA = {
       "priceIncrement": 130000,
       "purchasePrice": 17400000,
       "purchaseDate": 1787115842,
-      "points": 179,
+      "points": 196,
       "fitness": [
+        17,
         9,
         21,
         4,
-        1,
-        16
+        1
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 7.19,
+      "ptsPerMillion": 7.87,
       "negativeMatches": 0,
       "ownerId": 14295893,
       "ownerName": "Recreativo de Juerga"
@@ -4270,11 +4270,11 @@ window.BIWENGER_COMMUNITY_DATA = {
       "purchaseDate": 1787115843,
       "points": 177,
       "fitness": [
+        "injured",
         14,
         16,
         8,
-        8,
-        19
+        8
       ],
       "status": "injured",
       "statusInfo": "Pequeña lesión en el bíceps femoral del muslo derecho. Retorno estimado: Principios de Enero.",
@@ -4388,11 +4388,11 @@ window.BIWENGER_COMMUNITY_DATA = {
       "purchaseDate": 1786894720,
       "points": 17,
       "fitness": [
+        null,
         1,
         null,
         4,
-        3,
-        null
+        3
       ],
       "status": "ok",
       "statusInfo": null,
@@ -4489,33 +4489,33 @@ window.BIWENGER_COMMUNITY_DATA = {
       "ownerName": "Recreativo de Juerga"
     },
     {
-      "id": 39874,
-      "name": "Cepeda",
-      "slug": "lucas-cepeda",
-      "photoUrl": "https://cdn.biwenger.com/i/p/39874.png",
-      "teamId": 75,
-      "teamName": "Elche",
+      "id": 39431,
+      "name": "Thiago Fernández",
+      "slug": "t-fernandez",
+      "photoUrl": "https://cdn.biwenger.com/i/p/39431.png",
+      "teamId": 10,
+      "teamName": "Levante",
       "positionId": 4,
       "positionName": "Delantero",
       "positionShort": "DL",
-      "price": 1550000,
+      "price": 1330000,
       "priceIncrement": -10000,
-      "purchasePrice": 1651000,
-      "purchaseDate": 1796278072,
-      "points": 55,
+      "purchasePrice": 970000,
+      "purchaseDate": 1792645648,
+      "points": 51,
       "fitness": [
-        3,
-        3,
-        6,
         5,
-        4
+        3,
+        4,
+        1,
+        2
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 35.48,
+      "ptsPerMillion": 38.35,
       "negativeMatches": 0,
-      "ownerId": 14293127,
-      "ownerName": "Mourinho’s Revenge"
+      "ownerId": 14295466,
+      "ownerName": "Selenitos Galacticos"
     }
   ],
   "top5Pufos": [
@@ -4667,8 +4667,8 @@ window.BIWENGER_COMMUNITY_DATA = {
   ],
   "dreamTeam": {
     "formation": "3-4-3",
-    "totalPoints": 1336,
-    "totalValue": 176530000,
+    "totalPoints": 1366,
+    "totalValue": 176010000,
     "players": [
       {
         "id": 30487,
@@ -4729,6 +4729,35 @@ window.BIWENGER_COMMUNITY_DATA = {
         "ownerName": "Los intocables de Javi"
       },
       {
+        "id": 37739,
+        "name": "De la Fuente",
+        "slug": "a-de-la-fuente",
+        "photoUrl": "https://cdn.biwenger.com/i/p/37739.png",
+        "teamId": 10,
+        "teamName": "Levante",
+        "positionId": 2,
+        "positionName": "Defensa",
+        "positionShort": "DF",
+        "price": 3900000,
+        "priceIncrement": -20000,
+        "purchasePrice": 3120000,
+        "purchaseDate": 1788066455,
+        "points": 79,
+        "fitness": [
+          7,
+          3,
+          7,
+          1,
+          3
+        ],
+        "status": "warned",
+        "statusInfo": null,
+        "ptsPerMillion": 20.26,
+        "negativeMatches": 0,
+        "ownerId": 14298565,
+        "ownerName": "Deportivo de la Cogorza"
+      },
+      {
         "id": 28115,
         "name": "Kike Salas",
         "slug": "kike-salas",
@@ -4756,35 +4785,6 @@ window.BIWENGER_COMMUNITY_DATA = {
         "negativeMatches": 0,
         "ownerId": 14296207,
         "ownerName": "Ajax Pino"
-      },
-      {
-        "id": 23840,
-        "name": "Juan Iglesias",
-        "slug": "juan-iglesias",
-        "photoUrl": "https://cdn.biwenger.com/i/p/23840.png",
-        "teamId": 17,
-        "teamName": "Sevilla",
-        "positionId": 2,
-        "positionName": "Defensa",
-        "positionShort": "DF",
-        "price": 4420000,
-        "priceIncrement": 40000,
-        "purchasePrice": 3640000,
-        "purchaseDate": 1793167625,
-        "points": 74,
-        "fitness": [
-          7,
-          5,
-          6,
-          5,
-          6
-        ],
-        "status": "warned",
-        "statusInfo": null,
-        "ptsPerMillion": 16.74,
-        "negativeMatches": 0,
-        "ownerId": 14295893,
-        "ownerName": "Recreativo de Juerga"
       },
       {
         "id": 31027,
@@ -4845,6 +4845,35 @@ window.BIWENGER_COMMUNITY_DATA = {
         "ownerName": "Ajax Pino"
       },
       {
+        "id": 31243,
+        "name": "Fermín",
+        "slug": "fermin-lopez",
+        "photoUrl": "https://cdn.biwenger.com/i/p/31243.png",
+        "teamId": 3,
+        "teamName": "Barcelona",
+        "positionId": 3,
+        "positionName": "Centrocampista",
+        "positionShort": "MC",
+        "price": 15900000,
+        "priceIncrement": 150000,
+        "purchasePrice": 16000000,
+        "purchaseDate": 1787289138,
+        "points": 122,
+        "fitness": [
+          8,
+          "sanctioned",
+          "sanctioned",
+          5,
+          19
+        ],
+        "status": "ok",
+        "statusInfo": null,
+        "ptsPerMillion": 7.67,
+        "negativeMatches": 0,
+        "ownerId": 14295617,
+        "ownerName": "Cornellius"
+      },
+      {
         "id": 19547,
         "name": "Baena",
         "slug": "alex-baena",
@@ -4874,35 +4903,6 @@ window.BIWENGER_COMMUNITY_DATA = {
         "ownerName": "Ajax Pino"
       },
       {
-        "id": 31243,
-        "name": "Fermín",
-        "slug": "fermin-lopez",
-        "photoUrl": "https://cdn.biwenger.com/i/p/31243.png",
-        "teamId": 3,
-        "teamName": "Barcelona",
-        "positionId": 3,
-        "positionName": "Centrocampista",
-        "positionShort": "MC",
-        "price": 15900000,
-        "priceIncrement": 150000,
-        "purchasePrice": 16000000,
-        "purchaseDate": 1787289138,
-        "points": 114,
-        "fitness": [
-          "sanctioned",
-          "sanctioned",
-          5,
-          19,
-          17
-        ],
-        "status": "ok",
-        "statusInfo": null,
-        "ptsPerMillion": 7.17,
-        "negativeMatches": 0,
-        "ownerId": 14295617,
-        "ownerName": "Cornellius"
-      },
-      {
         "id": 26930,
         "name": "Raphinha",
         "slug": "raphinha",
@@ -4916,17 +4916,17 @@ window.BIWENGER_COMMUNITY_DATA = {
         "priceIncrement": 130000,
         "purchasePrice": 17400000,
         "purchaseDate": 1787115842,
-        "points": 179,
+        "points": 196,
         "fitness": [
+          17,
           9,
           21,
           4,
-          1,
-          16
+          1
         ],
         "status": "ok",
         "statusInfo": null,
-        "ptsPerMillion": 7.19,
+        "ptsPerMillion": 7.87,
         "negativeMatches": 0,
         "ownerId": 14295893,
         "ownerName": "Recreativo de Juerga"
@@ -4947,11 +4947,11 @@ window.BIWENGER_COMMUNITY_DATA = {
         "purchaseDate": 1787115843,
         "points": 177,
         "fitness": [
+          "injured",
           14,
           16,
           8,
-          8,
-          19
+          8
         ],
         "status": "injured",
         "statusInfo": "Pequeña lesión en el bíceps femoral del muslo derecho. Retorno estimado: Principios de Enero.",
