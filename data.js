@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-16T10:11:51.736922+00:00",
+  "updatedAt": "2026-12-17T03:14:15.671158+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -1048,8 +1048,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             13,
             10
           ],
-          "status": "ok",
-          "statusInfo": null,
+          "status": "doubt",
+          "statusInfo": "Traumatismo en el pie.",
           "ptsPerMillion": 5.64,
           "negativeMatches": 0,
           "ownerId": 14296207,
@@ -1894,8 +1894,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             3,
             7
           ],
-          "status": "ok",
-          "statusInfo": null,
+          "status": "injured",
+          "statusInfo": "Esguince en el ligamento lateral externo de la rodilla derecha. Retorno estimado: Principios de Enero.",
           "ptsPerMillion": 9.98,
           "negativeMatches": 0,
           "ownerId": 14295466,
@@ -3963,8 +3963,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             2,
             "injured"
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias en la rodilla.",
+          "status": "injured",
+          "statusInfo": "Rotura del ligamento cruzado anterior. Retorno estimado: Mediados de Agosto.",
           "ptsPerMillion": 63.16,
           "negativeMatches": 0,
           "ownerId": 14295617,
@@ -4510,8 +4510,8 @@ window.BIWENGER_COMMUNITY_DATA = {
         2,
         "injured"
       ],
-      "status": "doubt",
-      "statusInfo": "Molestias en la rodilla.",
+      "status": "injured",
+      "statusInfo": "Rotura del ligamento cruzado anterior. Retorno estimado: Mediados de Agosto.",
       "ptsPerMillion": 63.16,
       "negativeMatches": 0,
       "ownerId": 14295617,
@@ -4837,8 +4837,8 @@ window.BIWENGER_COMMUNITY_DATA = {
           3,
           7
         ],
-        "status": "ok",
-        "statusInfo": null,
+        "status": "injured",
+        "statusInfo": "Esguince en el ligamento lateral externo de la rodilla derecha. Retorno estimado: Principios de Enero.",
         "ptsPerMillion": 9.98,
         "negativeMatches": 0,
         "ownerId": 14295466,
