@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:19:36.145127+00:00",
+  "updatedAt": "2026-12-18T02:16:43.833265+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -1691,8 +1691,8 @@
             4,
             4
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias físicas.",
+          "status": "ok",
+          "statusInfo": null,
           "ptsPerMillion": 18.2,
           "negativeMatches": 0,
           "ownerId": 14295466,
