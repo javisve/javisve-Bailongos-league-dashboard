@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-18T13:49:57.656128+00:00",
+  "updatedAt": "2026-12-19T02:07:00.478478+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -584,8 +584,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             7,
             7
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias en el muslo izquierdo.",
+          "status": "injured",
+          "statusInfo": "Lesión muscular. Retorno estimado: Principios de Enero.",
           "ptsPerMillion": 14.65,
           "negativeMatches": 0,
           "ownerId": 14296207,
