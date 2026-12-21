@@ -552,7 +552,7 @@
         if (item.player && item.buyer && item.buyer !== '-') {
           targetText = `
             <div class="text-sm font-bold text-white">${item.player} <span class="text-xs font-normal text-slate-400">(${item.paid} · VM ${item.marketValue})</span></div>
-            <div class="text-xs text-slate-400 mt-0.5"><span class="text-slate-200 font-semibold">${item.buyer}</span> <span class="text-rose-400">➔ a</span> <span class="text-slate-300">${item.seller}</span></div>
+            <div class="text-xs text-slate-400 mt-0.5"><span class="text-slate-200 font-semibold">${item.buyer}</span> <span class="text-rose-400">se lo robó a</span> <span class="text-slate-200 font-semibold">${item.seller}</span></div>
           `;
         } else if (item.player && item.manager && item.paid && item.marketValue) {
           targetText = `
