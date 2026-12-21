@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T13:16:24.097207+00:00",
+  "updatedAt": "2026-12-21T02:01:01.351794+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
     "totalManagers": 8,
-    "totalPlayersOwned": 140,
-    "totalMarketValue": 800760000
+    "totalPlayersOwned": 138,
+    "totalMarketValue": 799370000
   },
   "standings": [
     {
@@ -66,17 +66,17 @@
           "priceIncrement": -60000,
           "purchasePrice": 11088750,
           "purchaseDate": 1790744783,
-          "points": 110,
+          "points": 121,
           "fitness": [
+            11,
             null,
             6,
             8,
-            9,
-            4
+            9
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 5.89,
+          "ptsPerMillion": 6.48,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -124,17 +124,17 @@
           "priceIncrement": 0,
           "purchasePrice": 300000,
           "purchaseDate": 1789189446,
-          "points": 56,
+          "points": 59,
           "fitness": [
+            3,
             5,
             2,
             5,
-            6,
             6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 31.64,
+          "ptsPerMillion": 33.33,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -182,17 +182,17 @@
           "priceIncrement": 90000,
           "purchasePrice": 10627070,
           "purchaseDate": 1794549990,
-          "points": 62,
+          "points": 64,
           "fitness": [
+            2,
             12,
             2,
             12,
-            4,
-            7
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 4.21,
+          "ptsPerMillion": 4.35,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -213,14 +213,14 @@
           "purchaseDate": 1794377161,
           "points": 0,
           "fitness": [
-            "injured",
+            "doubt",
             "injured",
             "injured",
             "injured",
             "injured"
           ],
-          "status": "injured",
-          "statusInfo": "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha. Retorno estimado: Principios de Enero.",
+          "status": "doubt",
+          "statusInfo": "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha.",
           "ptsPerMillion": 0.0,
           "negativeMatches": 0,
           "ownerId": 14295893,
@@ -414,17 +414,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 3450000,
           "purchaseDate": 1792126994,
-          "points": 86,
+          "points": 89,
           "fitness": [
+            3,
             12,
             3,
             6,
-            3,
             3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 22.57,
+          "ptsPerMillion": 23.36,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -443,17 +443,17 @@
           "priceIncrement": 0,
           "purchasePrice": 250000,
           "purchaseDate": 1787147888,
-          "points": 32,
+          "points": 34,
           "fitness": [
+            2,
             2,
             0,
             1,
-            3,
-            null
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 51.61,
+          "ptsPerMillion": 54.84,
           "negativeMatches": 0,
           "ownerId": 14295893,
           "ownerName": "Recreativo de Juerga"
@@ -549,14 +549,14 @@
           "purchaseDate": 1796796303,
           "points": 12,
           "fitness": [
+            "doubt",
             null,
             null,
             1,
-            "injured",
-            "doubt"
+            "injured"
           ],
-          "status": "injured",
-          "statusInfo": "Molestias en el gemelo y en el sóleo izquierdo. Retorno estimado: Principios de Enero.",
+          "status": "doubt",
+          "statusInfo": "Molestias en el gemelo y en el sóleo izquierdo.",
           "ptsPerMillion": 7.14,
           "negativeMatches": 0,
           "ownerId": 14296207,
@@ -578,14 +578,14 @@
           "purchaseDate": 1787029527,
           "points": 52,
           "fitness": [
+            "injured",
             2,
-            0,
             6,
-            7,
+            null,
             7
           ],
-          "status": "injured",
-          "statusInfo": "Lesión muscular. Retorno estimado: Principios de Enero.",
+          "status": "doubt",
+          "statusInfo": "Lesión muscular.",
           "ptsPerMillion": 15.66,
           "negativeMatches": 0,
           "ownerId": 14296207,
@@ -605,17 +605,17 @@
           "priceIncrement": -20000,
           "purchasePrice": 1920000,
           "purchaseDate": 1786894720,
-          "points": 55,
+          "points": 65,
           "fitness": [
+            10,
             4,
             2,
             4,
-            -1,
-            3
+            -1
           ],
           "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 28.65,
+          "ptsPerMillion": 33.85,
           "negativeMatches": 1,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -692,17 +692,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 8090000,
           "purchaseDate": 1794463547,
-          "points": 65,
+          "points": 72,
           "fitness": [
+            7,
             null,
             5,
             6,
-            6,
-            3
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.04,
+          "ptsPerMillion": 8.91,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -811,10 +811,10 @@
           "points": 123,
           "fitness": [
             "injured",
+            "injured",
             7,
             4,
-            7,
-            13
+            7
           ],
           "status": "injured",
           "statusInfo": "Lesión muscular en el muslo izquierdo. Retorno estimado: Mediados de Enero.",
@@ -837,17 +837,17 @@
           "priceIncrement": 20000,
           "purchasePrice": 5460000,
           "purchaseDate": 1795845934,
-          "points": 81,
+          "points": 87,
           "fitness": [
+            6,
             6,
             4,
             6,
-            3,
             3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 14.01,
+          "ptsPerMillion": 15.05,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -953,17 +953,17 @@
           "priceIncrement": 90000,
           "purchasePrice": 17739590,
           "purchaseDate": 1788153035,
-          "points": 144,
+          "points": 157,
           "fitness": [
+            13,
             7,
             7,
             null,
-            4,
-            14
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 6.54,
+          "ptsPerMillion": 7.13,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -1011,17 +1011,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 5441000,
           "purchaseDate": 1789621763,
-          "points": 100,
+          "points": 105,
           "fitness": [
+            5,
             1,
             11,
-            5,
             5,
             5
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 9.83,
+          "ptsPerMillion": 10.32,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -1042,14 +1042,14 @@
           "purchaseDate": 1791176765,
           "points": 69,
           "fitness": [
+            "injured",
             null,
             5,
             4,
-            13,
-            10
+            13
           ],
-          "status": "injured",
-          "statusInfo": "Traumatismo en el pie. Retorno estimado: Finales de Diciembre.",
+          "status": "ok",
+          "statusInfo": null,
           "ptsPerMillion": 6.03,
           "negativeMatches": 0,
           "ownerId": 14296207,
@@ -1069,17 +1069,17 @@
           "priceIncrement": -40000,
           "purchasePrice": 3861000,
           "purchaseDate": 1789967370,
-          "points": 86,
+          "points": 89,
           "fitness": [
+            3,
             3,
             4,
             2,
-            4,
-            6
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 15.61,
+          "ptsPerMillion": 16.15,
           "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
@@ -1092,10 +1092,10 @@
       "icon": "https://cdn.biwenger.com/i/u/14296022.png",
       "position": 3,
       "points": 948,
-      "squadValue": 123790000,
-      "playerCount": 19,
-      "avgPointsPerPlayer": 49.89,
-      "transfersCount": 142,
+      "squadValue": 122700000,
+      "playerCount": 18,
+      "avgPointsPerPlayer": 52.67,
+      "transfersCount": 143,
       "dominantClub": {
         "name": "Athletic",
         "count": 3
@@ -1115,17 +1115,17 @@
           "priceIncrement": 20000,
           "purchasePrice": 4330000,
           "purchaseDate": 1797746744,
-          "points": 88,
+          "points": 94,
           "fitness": [
+            6,
             6,
             0,
             10,
-            4,
-            9
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 20.23,
+          "ptsPerMillion": 21.61,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1202,17 +1202,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 5170000,
           "purchaseDate": 1789794655,
-          "points": 52,
+          "points": 59,
           "fitness": [
+            7,
             3,
             "doubt",
             "injured",
-            "doubt",
-            "doubt"
+            "injured"
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.74,
+          "ptsPerMillion": 9.92,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1289,17 +1289,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 3010000,
           "purchaseDate": 1790572144,
-          "points": 35,
+          "points": 38,
           "fitness": [
+            3,
             1,
             0,
             0,
-            3,
             3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.86,
+          "ptsPerMillion": 12.88,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1318,17 +1318,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 24350000,
           "purchaseDate": 1792213500,
-          "points": 158,
+          "points": 171,
           "fitness": [
+            13,
             9,
             2,
             4,
-            9,
-            5
+            9
           ],
-          "status": "ok",
+          "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 5.83,
+          "ptsPerMillion": 6.31,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1384,8 +1384,8 @@
             4,
             "injured"
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias en el hombro.",
+          "status": "injured",
+          "statusInfo": "Luxación acromioclavicular en el hombro derecho. Retorno estimado: Vuelta indefinida.",
           "ptsPerMillion": 17.75,
           "negativeMatches": 0,
           "ownerId": 14296022,
@@ -1434,17 +1434,17 @@
           "priceIncrement": 50000,
           "purchasePrice": 3460000,
           "purchaseDate": 1794809144,
-          "points": 66,
+          "points": 72,
           "fitness": [
+            6,
             7,
-            3,
             8,
-            7,
-            5
+            null,
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 13.87,
+          "ptsPerMillion": 15.13,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1566,35 +1566,6 @@
           "ownerName": "Los intocables de Javi"
         },
         {
-          "id": 39357,
-          "name": "Maciá",
-          "slug": "carlos-macia",
-          "photoUrl": "https://cdn.biwenger.com/i/p/39357.png",
-          "teamId": 19,
-          "teamName": "Villarreal",
-          "positionId": 3,
-          "positionName": "Centrocampista",
-          "positionShort": "MC",
-          "price": 1090000,
-          "priceIncrement": 10000,
-          "purchasePrice": 990000,
-          "purchaseDate": 1797401137,
-          "points": 45,
-          "fitness": [
-            3,
-            6,
-            5,
-            2,
-            2
-          ],
-          "status": "ok",
-          "statusInfo": null,
-          "ptsPerMillion": 41.28,
-          "negativeMatches": 0,
-          "ownerId": 14296022,
-          "ownerName": "Los intocables de Javi"
-        },
-        {
           "id": 41684,
           "name": "Grimaldo",
           "slug": "grimaldo",
@@ -1608,17 +1579,17 @@
           "priceIncrement": 130000,
           "purchasePrice": 6120000,
           "purchaseDate": 1790140000,
-          "points": 116,
+          "points": 119,
           "fitness": [
+            3,
             13,
             5,
             6,
-            9,
-            10
+            9
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.49,
+          "ptsPerMillion": 8.71,
           "negativeMatches": 0,
           "ownerId": 14296022,
           "ownerName": "Los intocables de Javi"
@@ -1770,17 +1741,17 @@
           "priceIncrement": 50000,
           "purchasePrice": 15999999,
           "purchaseDate": 1796537132,
-          "points": 88,
+          "points": 94,
           "fitness": [
             6,
             6,
-            4,
             6,
-            3
+            4,
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 6.32,
+          "ptsPerMillion": 6.75,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -1828,17 +1799,17 @@
           "priceIncrement": -10000,
           "purchasePrice": 2900000,
           "purchaseDate": 1786894720,
-          "points": 66,
+          "points": 77,
           "fitness": [
+            11,
             5,
             3,
             -1,
-            3,
-            11
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 22.76,
+          "ptsPerMillion": 26.55,
           "negativeMatches": 1,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -1857,17 +1828,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 3240000,
           "purchaseDate": 1786894720,
-          "points": 73,
+          "points": 76,
           "fitness": [
+            3,
             13,
             3,
             6,
-            6,
-            4
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 22.53,
+          "ptsPerMillion": 23.46,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -1886,17 +1857,17 @@
           "priceIncrement": -40000,
           "purchasePrice": 4581000,
           "purchaseDate": 1789707888,
-          "points": 82,
+          "points": 84,
           "fitness": [
+            2,
             3,
             2,
             2,
-            3,
-            2
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 22.4,
+          "ptsPerMillion": 22.95,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -1975,14 +1946,14 @@
           "purchaseDate": 1789880769,
           "points": 91,
           "fitness": [
+            "doubt",
             7,
             14,
             7,
-            3,
-            7
+            3
           ],
-          "status": "injured",
-          "statusInfo": "Esguince en el ligamento lateral externo de la rodilla derecha. Retorno estimado: Principios de Enero.",
+          "status": "doubt",
+          "statusInfo": "Esguince en el ligamento lateral externo de la rodilla derecha.",
           "ptsPerMillion": 10.91,
           "negativeMatches": 0,
           "ownerId": 14295466,
@@ -2002,17 +1973,17 @@
           "priceIncrement": -40000,
           "purchasePrice": 4911001,
           "purchaseDate": 1787374967,
-          "points": 74,
+          "points": 85,
           "fitness": [
+            11,
             2,
             -1,
             5,
-            5,
-            7
+            5
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 14.2,
+          "ptsPerMillion": 16.31,
           "negativeMatches": 1,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2060,17 +2031,17 @@
           "priceIncrement": -10000,
           "purchasePrice": 970000,
           "purchaseDate": 1792645648,
-          "points": 54,
+          "points": 57,
           "fitness": [
+            3,
             3,
             5,
             3,
-            4,
-            1
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 44.63,
+          "ptsPerMillion": 47.11,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2089,17 +2060,17 @@
           "priceIncrement": 90000,
           "purchasePrice": 5460000,
           "purchaseDate": 1786894720,
-          "points": 90,
+          "points": 98,
           "fitness": [
+            8,
             7,
             9,
             14,
-            13,
-            2
+            13
           ],
-          "status": "ok",
+          "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 16.48,
+          "ptsPerMillion": 17.95,
           "negativeMatches": 0,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2118,17 +2089,17 @@
           "priceIncrement": -20000,
           "purchasePrice": 1650000,
           "purchaseDate": 1786894720,
-          "points": 50,
+          "points": 53,
           "fitness": [
+            3,
             -2,
             -2,
             3,
-            1,
-            3
+            1
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 30.3,
+          "ptsPerMillion": 32.12,
           "negativeMatches": 2,
           "ownerId": 14295466,
           "ownerName": "Selenitos Galacticos"
@@ -2309,17 +2280,17 @@
           "priceIncrement": 20000,
           "purchasePrice": 3150000,
           "purchaseDate": 1786894720,
-          "points": 60,
+          "points": 64,
           "fitness": [
+            4,
             7,
-            3,
             5,
-            5,
-            7
+            null,
+            5
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 19.05,
+          "ptsPerMillion": 20.32,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2367,17 +2338,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 3810000,
           "purchaseDate": 1786894720,
-          "points": 73,
+          "points": 76,
           "fitness": [
+            3,
             2,
             5,
             8,
-            1,
-            4
+            1
           ],
-          "status": "ok",
+          "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 19.16,
+          "ptsPerMillion": 19.95,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2396,17 +2367,17 @@
           "priceIncrement": 90000,
           "purchasePrice": 7320000,
           "purchaseDate": 1793167625,
-          "points": 108,
+          "points": 111,
           "fitness": [
+            3,
             2,
             13,
             12,
-            4,
-            3
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.33,
+          "ptsPerMillion": 7.54,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2454,17 +2425,17 @@
           "priceIncrement": -20000,
           "purchasePrice": 3860000,
           "purchaseDate": 1787461488,
-          "points": 51,
+          "points": 56,
           "fitness": [
+            5,
             4,
             1,
             3,
-            5,
-            8
+            5
           ],
           "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 23.72,
+          "ptsPerMillion": 26.05,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2570,17 +2541,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 3120000,
           "purchaseDate": 1788066455,
-          "points": 86,
+          "points": 91,
           "fitness": [
+            5,
             7,
             7,
             3,
-            7,
-            1
+            7
           ],
           "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 20.05,
+          "ptsPerMillion": 21.21,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2628,17 +2599,17 @@
           "priceIncrement": -10000,
           "purchasePrice": 4900000,
           "purchaseDate": 1789448643,
-          "points": 40,
+          "points": 43,
           "fitness": [
+            3,
             3,
             1,
             3,
-            0,
-            3
+            0
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 9.3,
+          "ptsPerMillion": 10.0,
           "negativeMatches": 0,
           "ownerId": 14298565,
           "ownerName": "Deportivo de la Cogorza"
@@ -2735,10 +2706,10 @@
           "points": 44,
           "fitness": [
             null,
+            null,
             "doubt",
             "doubt",
-            "injured",
-            "doubt"
+            "injured"
           ],
           "status": "ok",
           "statusInfo": null,
@@ -2906,17 +2877,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 4650010,
           "purchaseDate": 1792818492,
-          "points": 45,
+          "points": 48,
           "fitness": [
+            3,
             "sanctioned",
             -5,
             7,
-            3,
-            null
+            3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 8.64,
+          "ptsPerMillion": 9.21,
           "negativeMatches": 1,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2993,17 +2964,17 @@
           "priceIncrement": -50000,
           "purchasePrice": 1490000,
           "purchaseDate": 1793599504,
-          "points": 29,
+          "points": 32,
           "fitness": [
             3,
-            5,
-            5,
             3,
+            5,
+            5,
             3
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 10.47,
+          "ptsPerMillion": 11.55,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3138,17 +3109,17 @@
           "priceIncrement": 0,
           "purchasePrice": 5090000,
           "purchaseDate": 1789535031,
-          "points": 63,
+          "points": 73,
           "fitness": [
+            10,
             null,
             "doubt",
             "injured",
-            2,
-            5
+            2
           ],
           "status": "warned",
           "statusInfo": null,
-          "ptsPerMillion": 11.69,
+          "ptsPerMillion": 13.54,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3225,17 +3196,17 @@
           "priceIncrement": 0,
           "purchasePrice": 1550010,
           "purchaseDate": 1795932362,
-          "points": 50,
+          "points": 52,
           "fitness": [
+            2,
             7,
             -1,
             4,
-            7,
-            4
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 30.49,
+          "ptsPerMillion": 31.71,
           "negativeMatches": 1,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3271,17 +3242,17 @@
           "priceIncrement": 20000,
           "purchasePrice": 5515000,
           "purchaseDate": 1795673145,
-          "points": 78,
+          "points": 85,
           "fitness": [
+            7,
             4,
             6,
             4,
-            4,
-            7
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 16.88,
+          "ptsPerMillion": 18.4,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3300,17 +3271,17 @@
           "priceIncrement": 40000,
           "purchasePrice": 3111000,
           "purchaseDate": 1793945229,
-          "points": 79,
+          "points": 82,
           "fitness": [
+            3,
             6,
             7,
             7,
-            6,
-            5
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 17.59,
+          "ptsPerMillion": 18.26,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3358,17 +3329,17 @@
           "priceIncrement": -20000,
           "purchasePrice": 6911000,
           "purchaseDate": 1792645648,
-          "points": 78,
+          "points": 88,
           "fitness": [
+            10,
             2,
             4,
             6,
-            1,
-            6
+            1
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 11.69,
+          "ptsPerMillion": 13.19,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3474,17 +3445,17 @@
           "priceIncrement": 90000,
           "purchasePrice": 16521000,
           "purchaseDate": 1789362356,
-          "points": 157,
+          "points": 165,
           "fitness": [
+            8,
             16,
             1,
             17,
-            7,
-            8
+            7
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 7.57,
+          "ptsPerMillion": 7.96,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3532,17 +3503,17 @@
           "priceIncrement": 30000,
           "purchasePrice": 3910000,
           "purchaseDate": 1797487565,
-          "points": 82,
+          "points": 86,
           "fitness": [
+            4,
             8,
             1,
             1,
-            5,
-            2
+            5
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 27.33,
+          "ptsPerMillion": 28.67,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3619,17 +3590,17 @@
           "priceIncrement": 50000,
           "purchasePrice": 1676000,
           "purchaseDate": 1794290879,
-          "points": 52,
+          "points": 57,
           "fitness": [
+            5,
             7,
             6,
             0,
-            2,
-            6
+            2
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 26.13,
+          "ptsPerMillion": 28.64,
           "negativeMatches": 0,
           "ownerId": 14293127,
           "ownerName": "Mourinho’s Revenge"
@@ -3729,44 +3700,15 @@
       "icon": "https://cdn.biwenger.com/i/u/14295617.png",
       "position": 8,
       "points": 715,
-      "squadValue": 65690000,
-      "playerCount": 16,
-      "avgPointsPerPlayer": 44.69,
-      "transfersCount": 15,
+      "squadValue": 65390000,
+      "playerCount": 15,
+      "avgPointsPerPlayer": 47.67,
+      "transfersCount": 16,
       "dominantClub": {
         "name": "Valencia",
         "count": 2
       },
       "players": [
-        {
-          "id": 91,
-          "name": "Mayoral",
-          "slug": "borja-mayoral",
-          "photoUrl": "https://cdn.biwenger.com/i/p/91.png",
-          "teamId": 8,
-          "teamName": "Getafe",
-          "positionId": 4,
-          "positionName": "Delantero",
-          "positionShort": "DL",
-          "price": 300000,
-          "priceIncrement": 0,
-          "purchasePrice": 300000,
-          "purchaseDate": 1786894720,
-          "points": 8,
-          "fitness": [
-            2,
-            null,
-            null,
-            1,
-            null
-          ],
-          "status": "ok",
-          "statusInfo": null,
-          "ptsPerMillion": 26.67,
-          "negativeMatches": 0,
-          "ownerId": 14295617,
-          "ownerName": "Cornellius"
-        },
         {
           "id": 11677,
           "name": "Dimitrievski",
@@ -3868,17 +3810,17 @@
           "priceIncrement": 40000,
           "purchasePrice": 9140000,
           "purchaseDate": 1792731950,
-          "points": 94,
+          "points": 97,
           "fitness": [
+            3,
             5,
             6,
             3,
-            8,
-            4
+            8
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.47,
+          "ptsPerMillion": 12.86,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3897,17 +3839,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 13500000,
           "purchaseDate": 1793599504,
-          "points": 107,
+          "points": 113,
           "fitness": [
-            3,
             6,
+            3,
             "sanctioned",
-            4,
-            1
+            "sanctioned",
+            4
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 12.86,
+          "ptsPerMillion": 13.58,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3926,17 +3868,17 @@
           "priceIncrement": 40000,
           "purchasePrice": 5900000,
           "purchaseDate": 1786894720,
-          "points": 78,
+          "points": 91,
           "fitness": [
+            13,
             3,
-            5,
             14,
-            11,
-            5
+            null,
+            11
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 13.22,
+          "ptsPerMillion": 15.42,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -3987,8 +3929,8 @@
           "points": 41,
           "fitness": [
             0,
+            0,
             null,
-            3,
             3,
             3
           ],
@@ -4013,17 +3955,17 @@
           "priceIncrement": 10000,
           "purchasePrice": 3440000,
           "purchaseDate": 1786894720,
-          "points": 80,
+          "points": 84,
           "fitness": [
+            4,
             4,
             3,
             9,
-            6,
-            4
+            6
           ],
           "status": "ok",
           "statusInfo": null,
-          "ptsPerMillion": 23.26,
+          "ptsPerMillion": 24.42,
           "negativeMatches": 0,
           "ownerId": 14295617,
           "ownerName": "Cornellius"
@@ -4160,11 +4102,11 @@
           "purchaseDate": 1789103312,
           "points": 48,
           "fitness": [
+            "injured",
             1,
             2,
-            -1,
-            3,
-            4
+            null,
+            -1
           ],
           "status": "injured",
           "statusInfo": "Lesión muscular en el sóleo. Retorno estimado: Mediados de Enero.",
@@ -4233,14 +4175,14 @@
       "badge": "🚜",
       "description": "Mánager que más fichajes ha cerrado en el mercado",
       "manager": "Los intocables de Javi",
-      "value": "142 fichajes"
+      "value": "143 fichajes"
     },
     "elInmovilista": {
       "title": "El Inmovilista",
       "badge": "🗿",
       "description": "Mánager más fiel a su equipo (menos fichajes en el mercado)",
       "manager": "Cornellius",
-      "value": "15 fichajes"
+      "value": "16 fichajes"
     },
     "reyMidas": {
       "title": "El Rey Midas",
@@ -4254,7 +4196,7 @@
       "badge": "🪙",
       "description": "Mánager con el equipo más humilde en valor",
       "manager": "Cornellius",
-      "value": "65.690.000 €"
+      "value": "65.390.000 €"
     },
     "elChollo": {
       "title": "El Chollo de la Liga",
@@ -4270,7 +4212,7 @@
       "description": "Jugador de alto coste y bajo rendimiento en puntos",
       "player": "Vinícius Jr",
       "owner": "Recreativo de Juerga",
-      "value": "62 pts / 14.720.000 €"
+      "value": "64 pts / 14.720.000 €"
     },
     "elMonotematico": {
       "title": "El Monotemático",
@@ -4295,17 +4237,17 @@
       "priceIncrement": 10000,
       "purchasePrice": 24350000,
       "purchaseDate": 1792213500,
-      "points": 158,
+      "points": 171,
       "fitness": [
+        13,
         9,
         2,
         4,
-        9,
-        5
+        9
       ],
-      "status": "ok",
+      "status": "warned",
       "statusInfo": null,
-      "ptsPerMillion": 5.83,
+      "ptsPerMillion": 6.31,
       "negativeMatches": 0,
       "ownerId": 14296022,
       "ownerName": "Los intocables de Javi"
@@ -4382,17 +4324,17 @@
       "priceIncrement": 90000,
       "purchasePrice": 17739590,
       "purchaseDate": 1788153035,
-      "points": 144,
+      "points": 157,
       "fitness": [
+        13,
         7,
         7,
         null,
-        4,
-        14
+        4
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 6.54,
+      "ptsPerMillion": 7.13,
       "negativeMatches": 0,
       "ownerId": 14296207,
       "ownerName": "Ajax Pino"
@@ -4411,17 +4353,17 @@
       "priceIncrement": 90000,
       "purchasePrice": 16521000,
       "purchaseDate": 1789362356,
-      "points": 157,
+      "points": 165,
       "fitness": [
+        8,
         16,
         1,
         17,
-        7,
-        8
+        7
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 7.57,
+      "ptsPerMillion": 7.96,
       "negativeMatches": 0,
       "ownerId": 14293127,
       "ownerName": "Mourinho’s Revenge"
@@ -4500,17 +4442,17 @@
       "priceIncrement": 10000,
       "purchasePrice": 24350000,
       "purchaseDate": 1792213500,
-      "points": 158,
+      "points": 171,
       "fitness": [
+        13,
         9,
         2,
         4,
-        9,
-        5
+        9
       ],
-      "status": "ok",
+      "status": "warned",
       "statusInfo": null,
-      "ptsPerMillion": 5.83,
+      "ptsPerMillion": 6.31,
       "negativeMatches": 0,
       "ownerId": 14296022,
       "ownerName": "Los intocables de Javi"
@@ -4529,49 +4471,49 @@
       "priceIncrement": 90000,
       "purchasePrice": 16521000,
       "purchaseDate": 1789362356,
-      "points": 157,
+      "points": 165,
       "fitness": [
+        8,
         16,
         1,
         17,
-        7,
-        8
+        7
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 7.57,
+      "ptsPerMillion": 7.96,
       "negativeMatches": 0,
       "ownerId": 14293127,
       "ownerName": "Mourinho’s Revenge"
     },
     {
-      "id": 31243,
-      "name": "Fermín",
-      "slug": "fermin-lopez",
-      "photoUrl": "https://cdn.biwenger.com/i/p/31243.png",
-      "teamId": 3,
-      "teamName": "Barcelona",
+      "id": 30477,
+      "name": "Bellingham",
+      "slug": "jude-bellingham",
+      "photoUrl": "https://cdn.biwenger.com/i/p/30477.png",
+      "teamId": 15,
+      "teamName": "Real Madrid",
       "positionId": 3,
       "positionName": "Centrocampista",
       "positionShort": "MC",
-      "price": 17600000,
-      "priceIncrement": 110000,
-      "purchasePrice": 16000000,
-      "purchaseDate": 1787289138,
-      "points": 146,
+      "price": 22030000,
+      "priceIncrement": 90000,
+      "purchasePrice": 17739590,
+      "purchaseDate": 1788153035,
+      "points": 157,
       "fitness": [
-        6,
-        18,
-        8,
-        "sanctioned",
-        "sanctioned"
+        13,
+        7,
+        7,
+        null,
+        4
       ],
-      "status": "warned",
+      "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 8.3,
+      "ptsPerMillion": 7.13,
       "negativeMatches": 0,
-      "ownerId": 14295617,
-      "ownerName": "Cornellius"
+      "ownerId": 14296207,
+      "ownerName": "Ajax Pino"
     }
   ],
   "top5PtsPerMillion": [
@@ -4676,49 +4618,49 @@
       "priceIncrement": 0,
       "purchasePrice": 250000,
       "purchaseDate": 1787147888,
-      "points": 32,
+      "points": 34,
       "fitness": [
+        2,
         2,
         0,
         1,
-        3,
-        null
+        3
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 51.61,
+      "ptsPerMillion": 54.84,
       "negativeMatches": 0,
       "ownerId": 14295893,
       "ownerName": "Recreativo de Juerga"
     },
     {
-      "id": 42570,
-      "name": "José Alberto López",
-      "slug": "jose-alberto-lopez",
-      "photoUrl": "https://cdn.biwenger.com/i/p/42570.png",
-      "teamId": 812,
-      "teamName": "Racing",
-      "positionId": 5,
-      "positionName": "Otro",
-      "positionShort": "OT",
-      "price": 460000,
-      "priceIncrement": 0,
-      "purchasePrice": 510000,
-      "purchaseDate": 1797228287,
-      "points": 21,
+      "id": 39431,
+      "name": "Thiago Fernández",
+      "slug": "t-fernandez",
+      "photoUrl": "https://cdn.biwenger.com/i/p/39431.png",
+      "teamId": 10,
+      "teamName": "Levante",
+      "positionId": 4,
+      "positionName": "Delantero",
+      "positionShort": "DL",
+      "price": 1210000,
+      "priceIncrement": -10000,
+      "purchasePrice": 970000,
+      "purchaseDate": 1792645648,
+      "points": 57,
       "fitness": [
-        0,
-        1,
-        0,
         3,
-        3
+        3,
+        5,
+        3,
+        4
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 45.65,
+      "ptsPerMillion": 47.11,
       "negativeMatches": 0,
-      "ownerId": 14293127,
-      "ownerName": "Mourinho’s Revenge"
+      "ownerId": 14295466,
+      "ownerName": "Selenitos Galacticos"
     }
   ],
   "top5Pufos": [
@@ -4738,14 +4680,14 @@
       "purchaseDate": 1794377161,
       "points": 0,
       "fitness": [
-        "injured",
+        "doubt",
         "injured",
         "injured",
         "injured",
         "injured"
       ],
-      "status": "injured",
-      "statusInfo": "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha. Retorno estimado: Principios de Enero.",
+      "status": "doubt",
+      "statusInfo": "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha.",
       "ptsPerMillion": 0.0,
       "negativeMatches": 0,
       "ownerId": 14295893,
@@ -4852,17 +4794,17 @@
       "priceIncrement": 90000,
       "purchasePrice": 10627070,
       "purchaseDate": 1794549990,
-      "points": 62,
+      "points": 64,
       "fitness": [
+        2,
         12,
         2,
         12,
-        4,
-        7
+        4
       ],
       "status": "ok",
       "statusInfo": null,
-      "ptsPerMillion": 4.21,
+      "ptsPerMillion": 4.35,
       "negativeMatches": 0,
       "ownerId": 14295893,
       "ownerName": "Recreativo de Juerga"
@@ -4870,7 +4812,7 @@
   ],
   "dreamTeam": {
     "formation": "3-4-3",
-    "totalPoints": 1529,
+    "totalPoints": 1566,
     "totalValue": 178850000,
     "players": [
       {
@@ -4916,17 +4858,17 @@
         "priceIncrement": 130000,
         "purchasePrice": 6120000,
         "purchaseDate": 1790140000,
-        "points": 116,
+        "points": 119,
         "fitness": [
+          3,
           13,
           5,
           6,
-          9,
-          10
+          9
         ],
         "status": "ok",
         "statusInfo": null,
-        "ptsPerMillion": 8.49,
+        "ptsPerMillion": 8.71,
         "negativeMatches": 0,
         "ownerId": 14296022,
         "ownerName": "Los intocables de Javi"
@@ -5003,20 +4945,49 @@
         "priceIncrement": 90000,
         "purchasePrice": 16521000,
         "purchaseDate": 1789362356,
-        "points": 157,
+        "points": 165,
         "fitness": [
+          8,
           16,
           1,
           17,
-          7,
-          8
+          7
         ],
         "status": "ok",
         "statusInfo": null,
-        "ptsPerMillion": 7.57,
+        "ptsPerMillion": 7.96,
         "negativeMatches": 0,
         "ownerId": 14293127,
         "ownerName": "Mourinho’s Revenge"
+      },
+      {
+        "id": 30477,
+        "name": "Bellingham",
+        "slug": "jude-bellingham",
+        "photoUrl": "https://cdn.biwenger.com/i/p/30477.png",
+        "teamId": 15,
+        "teamName": "Real Madrid",
+        "positionId": 3,
+        "positionName": "Centrocampista",
+        "positionShort": "MC",
+        "price": 22030000,
+        "priceIncrement": 90000,
+        "purchasePrice": 17739590,
+        "purchaseDate": 1788153035,
+        "points": 157,
+        "fitness": [
+          13,
+          7,
+          7,
+          null,
+          4
+        ],
+        "status": "ok",
+        "statusInfo": null,
+        "ptsPerMillion": 7.13,
+        "negativeMatches": 0,
+        "ownerId": 14296207,
+        "ownerName": "Ajax Pino"
       },
       {
         "id": 31243,
@@ -5048,35 +5019,6 @@
         "ownerName": "Cornellius"
       },
       {
-        "id": 30477,
-        "name": "Bellingham",
-        "slug": "jude-bellingham",
-        "photoUrl": "https://cdn.biwenger.com/i/p/30477.png",
-        "teamId": 15,
-        "teamName": "Real Madrid",
-        "positionId": 3,
-        "positionName": "Centrocampista",
-        "positionShort": "MC",
-        "price": 22030000,
-        "priceIncrement": 90000,
-        "purchasePrice": 17739590,
-        "purchaseDate": 1788153035,
-        "points": 144,
-        "fitness": [
-          7,
-          7,
-          null,
-          4,
-          14
-        ],
-        "status": "ok",
-        "statusInfo": null,
-        "ptsPerMillion": 6.54,
-        "negativeMatches": 0,
-        "ownerId": 14296207,
-        "ownerName": "Ajax Pino"
-      },
-      {
         "id": 19547,
         "name": "Baena",
         "slug": "alex-baena",
@@ -5093,10 +5035,10 @@
         "points": 123,
         "fitness": [
           "injured",
+          "injured",
           7,
           4,
-          7,
-          13
+          7
         ],
         "status": "injured",
         "statusInfo": "Lesión muscular en el muslo izquierdo. Retorno estimado: Mediados de Enero.",
@@ -5177,17 +5119,17 @@
         "priceIncrement": 10000,
         "purchasePrice": 24350000,
         "purchaseDate": 1792213500,
-        "points": 158,
+        "points": 171,
         "fitness": [
+          13,
           9,
           2,
           4,
-          9,
-          5
+          9
         ],
-        "status": "ok",
+        "status": "warned",
         "statusInfo": null,
-        "ptsPerMillion": 5.83,
+        "ptsPerMillion": 6.31,
         "negativeMatches": 0,
         "ownerId": 14296022,
         "ownerName": "Los intocables de Javi"
