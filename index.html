@@ -531,6 +531,7 @@
         { key: 'balonDeOro', gradient: 'from-yellow-500/20 to-amber-500/10', border: 'border-yellow-500/30', textCol: 'text-yellow-400' },
         { key: 'maquinaFichar', gradient: 'from-blue-500/20 to-sky-500/10', border: 'border-blue-500/30', textCol: 'text-blue-400' },
         { key: 'elInmovilista', gradient: 'from-stone-600/20 to-zinc-700/10', border: 'border-stone-600/40', textCol: 'text-stone-300' },
+        { key: 'elClausulazo', gradient: 'from-red-500/20 to-orange-600/10', border: 'border-red-500/30', textCol: 'text-red-400' },
         { key: 'reyMidas', gradient: 'from-cyan-500/20 to-blue-500/10', border: 'border-cyan-500/30', textCol: 'text-cyan-400' },
         { key: 'elMonje', gradient: 'from-emerald-500/20 to-teal-500/10', border: 'border-emerald-500/30', textCol: 'text-emerald-400' },
         { key: 'elChollo', gradient: 'from-lime-500/20 to-emerald-500/10', border: 'border-lime-500/30', textCol: 'text-lime-400' },
@@ -546,7 +547,12 @@
         card.className = `bg-gradient-to-br ${t.gradient} bg-slate-900/90 border ${t.border} rounded-2xl p-4 sm:p-5 shadow-lg flex flex-col justify-between`;
         
         let targetText = '';
-        if (item.player && item.owner) {
+        if (item.player && item.buyer && item.buyer !== '-') {
+          targetText = `
+            <div class="text-sm font-bold text-white">${item.player} <span class="text-xs font-normal text-slate-400">(${item.paid} · VM ${item.marketValue})</span></div>
+            <div class="text-xs text-slate-400 mt-0.5"><span class="text-slate-200 font-semibold">${item.buyer}</span> <span class="text-rose-400">➔ a</span> <span class="text-slate-300">${item.seller}</span></div>
+          `;
+        } else if (item.player && item.owner) {
           targetText = `<div class="text-sm font-bold text-white">${item.player}</div><div class="text-xs text-slate-400">Dueño: <span class="text-slate-200 font-semibold">${item.owner}</span></div>`;
         } else if (item.player && item.manager) {
           targetText = `<div class="text-sm font-bold text-white">${item.player}</div><div class="text-xs text-slate-400">Mánager: <span class="text-slate-200 font-semibold">${item.manager}</span></div>`;

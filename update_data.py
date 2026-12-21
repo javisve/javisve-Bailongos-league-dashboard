@@ -4,7 +4,12 @@ import json
 import time
 import requests
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+try:
+    from zoneinfo import ZoneInfo
+    MADRID_TZ = ZoneInfo("Europe/Madrid")
+except Exception:
+    MADRID_TZ = timezone(timedelta(hours=1))
 
 BASE_URL = "https://biwenger.as.com/api/v2"
 CDN_URL = "https://cf.biwenger.com/api/v2"
@@ -384,6 +389,85 @@ def main():
 
     el_inmovilista = min(managers_data, key=lambda m: m["transfersCount"]) if managers_data else None
 
+    # Calcular "El Clausulazo": clausulazo mas alto medido por importe pagado sobre el valor de mercado ese dia
+    users_name_map = {u["id"]: u["name"] for u in users_raw}
+    clause_events = []
+    for ev in board_events:
+        if ev.get("type") == "transfer" and isinstance(ev.get("content"), list):
+            ev_ts = int(ev.get("date", 0) or 0)
+            for item in ev["content"]:
+                if isinstance(item, dict) and item.get("type") == "clause":
+                    pid = item.get("player")
+                    amt = item.get("amount", 0)
+                    buyer_raw = item.get("to")
+                    seller_raw = item.get("from")
+                    buyer_id = buyer_raw.get("id") if isinstance(buyer_raw, dict) else buyer_raw
+                    seller_id = seller_raw.get("id") if isinstance(seller_raw, dict) else seller_raw
+                    buyer_name = users_name_map.get(buyer_id) or (buyer_raw.get("name") if isinstance(buyer_raw, dict) else "Desconocido")
+                    seller_name = users_name_map.get(seller_id) or (seller_raw.get("name") if isinstance(seller_raw, dict) else "Desconocido")
+                    clause_events.append({
+                        "date": ev_ts,
+                        "playerId": pid,
+                        "amount": amt,
+                        "buyerName": buyer_name,
+                        "sellerName": seller_name
+                    })
+
+    el_clausulazo = None
+    if clause_events:
+        clause_prices_cache = {}
+        unique_clause_pids = set(c["playerId"] for c in clause_events if c["playerId"])
+        for pid in unique_clause_pids:
+            try:
+                p_resp = requests.get(f"{BASE_URL}/players/la-liga/{pid}?fields=prices,name", headers=headers, timeout=10)
+                if p_resp.status_code == 200:
+                    p_data = p_resp.json().get("data", {})
+                    clause_prices_cache[pid] = {
+                        "name": p_data.get("name") or all_players_db.get(str(pid), {}).get("name", f"Jugador {pid}"),
+                        "prices": {str(x[0]): x[1] for x in p_data.get("prices", [])}
+                    }
+            except Exception as e:
+                log(f"Aviso descargando historico de precios para jugador {pid}: {e}")
+
+        today_madrid_yymmdd = datetime.now(MADRID_TZ).strftime("%y%m%d")
+        evaluated_clauses = []
+        for c in clause_events:
+            pid = c["playerId"]
+            amt = c["amount"]
+            dt_madrid = datetime.fromtimestamp(c["date"], tz=MADRID_TZ)
+            # Biwenger actualiza valores de mercado a las 07:00 hora peninsular
+            ref_dt = dt_madrid - timedelta(days=1) if dt_madrid.hour < 7 else dt_madrid
+            ref_yymmdd = ref_dt.strftime("%y%m%d")
+
+            p_cached = clause_prices_cache.get(pid, {})
+            p_name = p_cached.get("name") or all_players_db.get(str(pid), {}).get("name", f"Jugador {pid}")
+            prices_map = p_cached.get("prices", {})
+
+            mv = prices_map.get(ref_yymmdd)
+            if not mv and ref_yymmdd == today_madrid_yymmdd:
+                mv = all_players_db.get(str(pid), {}).get("price")
+            if not mv and prices_map:
+                sorted_dates = sorted(int(k) for k in prices_map.keys())
+                closest = str(min(sorted_dates, key=lambda d: abs(d - int(ref_yymmdd))))
+                mv = prices_map.get(closest)
+            if not mv:
+                mv = all_players_db.get(str(pid), {}).get("price", amt)
+
+            overpay = amt - mv
+            evaluated_clauses.append({
+                "playerId": pid,
+                "playerName": p_name,
+                "buyerName": c["buyerName"],
+                "sellerName": c["sellerName"],
+                "amount": amt,
+                "marketValue": mv,
+                "overpay": overpay,
+                "date": dt_madrid.strftime("%Y-%m-%d")
+            })
+
+        if evaluated_clauses:
+            el_clausulazo = max(evaluated_clauses, key=lambda x: (x["overpay"], x["amount"]))
+
     best_talisman = max(all_league_players, key=lambda p: (p["points"], p["price"])) if all_league_players else None
     capitan_general = None
     if best_talisman:
@@ -451,6 +535,17 @@ def main():
                 "description": "Mánager más fiel a su equipo (menos fichajes en el mercado)",
                 "manager": el_inmovilista["name"] if el_inmovilista else "-",
                 "value": f"{el_inmovilista['transfersCount']} fichajes" if el_inmovilista else "-"
+            },
+            "elClausulazo": {
+                "title": "El Clausulazo",
+                "badge": "🚨",
+                "description": "Clausulazo más alto pagado sobre el valor de mercado",
+                "player": el_clausulazo["playerName"] if el_clausulazo else "-",
+                "buyer": el_clausulazo["buyerName"] if el_clausulazo else "-",
+                "seller": el_clausulazo["sellerName"] if el_clausulazo else "-",
+                "paid": f"{el_clausulazo['amount']:,} €".replace(",", ".") if el_clausulazo else "-",
+                "marketValue": f"{el_clausulazo['marketValue']:,} €".replace(",", ".") if el_clausulazo else "-",
+                "value": f"{'+' if el_clausulazo['overpay'] >= 0 else ''}{el_clausulazo['overpay']:,} €".replace(",", ".") if el_clausulazo else "-"
             },
             "reyMidas": {
                 "title": "El Rey Midas",
