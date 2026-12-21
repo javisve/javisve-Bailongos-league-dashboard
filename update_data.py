@@ -18,6 +18,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_JSON_PATH = os.path.join(SCRIPT_DIR, "data.json")
 DATA_JS_PATH = os.path.join(SCRIPT_DIR, "data.js")
 CACHE_FILE = os.path.join(SCRIPT_DIR, "competitions_cache.json")
+MARKET_PRICES_CACHE_FILE = os.path.join(SCRIPT_DIR, "market_prices_cache.json")
 
 def log(msg):
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}")
@@ -389,14 +390,46 @@ def main():
 
     el_inmovilista = min(managers_data, key=lambda m: m["transfersCount"]) if managers_data else None
 
-    # Calcular "El Clausulazo": clausulazo mas alto medido por importe pagado sobre el valor de mercado ese dia
+    # Calcular "El Fichaje Récord", "La Puja Récord" y "El Clausulazo" a partir de eventos publicos del tablon
     users_name_map = {u["id"]: u["name"] for u in users_raw}
-    clause_events = []
+    reset_events = [int(ev.get("date", 0) or 0) for ev in board_events if ev.get("type") == "leagueReset"]
+    latest_reset_ts = max(reset_events) if reset_events else 0
+
+    all_purchases = []
     for ev in board_events:
-        if ev.get("type") == "transfer" and isinstance(ev.get("content"), list):
-            ev_ts = int(ev.get("date", 0) or 0)
-            for item in ev["content"]:
-                if isinstance(item, dict) and item.get("type") == "clause":
+        ev_ts = int(ev.get("date", 0) or 0)
+        if ev_ts < latest_reset_ts:
+            continue
+        etype = ev.get("type")
+        content = ev.get("content")
+        if etype == "market" and isinstance(content, list):
+            dt_madrid = datetime.fromtimestamp(ev_ts, tz=MADRID_TZ)
+            # La resolucion del mercado ocurre a las 07:00 del dia T; la puja se hizo el dia T-1
+            ref_yymmdd = (dt_madrid - timedelta(days=1)).strftime("%y%m%d")
+            for item in content:
+                if isinstance(item, dict) and item.get("to") is not None:
+                    pid = item.get("player")
+                    amt = item.get("amount", 0)
+                    buyer_raw = item.get("to")
+                    buyer_id = buyer_raw.get("id") if isinstance(buyer_raw, dict) else buyer_raw
+                    buyer_name = users_name_map.get(buyer_id) or (buyer_raw.get("name") if isinstance(buyer_raw, dict) else "Desconocido")
+                    all_purchases.append({
+                        "kind": "market",
+                        "date": ev_ts,
+                        "dateStr": dt_madrid.strftime("%Y-%m-%d"),
+                        "refYymmdd": ref_yymmdd,
+                        "playerId": pid,
+                        "amount": amt,
+                        "buyerName": buyer_name,
+                        "sellerName": "Mercado"
+                    })
+        elif etype == "transfer" and isinstance(content, list):
+            dt_madrid = datetime.fromtimestamp(ev_ts, tz=MADRID_TZ)
+            # Biwenger actualiza valores de mercado a las 07:00 hora peninsular
+            ref_dt = dt_madrid - timedelta(days=1) if dt_madrid.hour < 7 else dt_madrid
+            ref_yymmdd = ref_dt.strftime("%y%m%d")
+            for item in content:
+                if isinstance(item, dict) and item.get("to") is not None:
                     pid = item.get("player")
                     amt = item.get("amount", 0)
                     buyer_raw = item.get("to")
@@ -405,68 +438,102 @@ def main():
                     seller_id = seller_raw.get("id") if isinstance(seller_raw, dict) else seller_raw
                     buyer_name = users_name_map.get(buyer_id) or (buyer_raw.get("name") if isinstance(buyer_raw, dict) else "Desconocido")
                     seller_name = users_name_map.get(seller_id) or (seller_raw.get("name") if isinstance(seller_raw, dict) else "Desconocido")
-                    clause_events.append({
+                    kind = "clause" if item.get("type") == "clause" else "direct"
+                    all_purchases.append({
+                        "kind": kind,
                         "date": ev_ts,
+                        "dateStr": dt_madrid.strftime("%Y-%m-%d"),
+                        "refYymmdd": ref_yymmdd,
                         "playerId": pid,
                         "amount": amt,
                         "buyerName": buyer_name,
                         "sellerName": seller_name
                     })
 
-    el_clausulazo = None
-    if clause_events:
-        clause_prices_cache = {}
-        unique_clause_pids = set(c["playerId"] for c in clause_events if c["playerId"])
-        for pid in unique_clause_pids:
+    # Cargar cache compacta de precios historicos publicos de LaLiga (solo fechas de operaciones)
+    market_prices_cache = {}
+    if os.path.exists(MARKET_PRICES_CACHE_FILE):
+        try:
+            with open(MARKET_PRICES_CACHE_FILE, "r", encoding="utf-8") as f:
+                market_prices_cache = json.load(f)
+        except Exception:
+            market_prices_cache = {}
+
+    needed_by_pid = {}
+    for p in all_purchases:
+        if p["kind"] in ("market", "clause") and p["playerId"]:
+            str_pid = str(p["playerId"])
+            cached_prices = market_prices_cache.get(str_pid, {}).get("prices", {})
+            if p["refYymmdd"] not in cached_prices:
+                needed_by_pid.setdefault(str_pid, set()).add(p["refYymmdd"])
+
+    today_madrid_yymmdd = datetime.now(MADRID_TZ).strftime("%y%m%d")
+    cache_updated = False
+    if needed_by_pid:
+        log(f"Consultando precios historicos publicos para {len(needed_by_pid)} jugador(es)...")
+        for str_pid, ref_dates in needed_by_pid.items():
             try:
-                p_resp = requests.get(f"{BASE_URL}/players/la-liga/{pid}?fields=prices,name", headers=headers, timeout=10)
+                p_resp = requests.get(f"{BASE_URL}/players/la-liga/{str_pid}?fields=prices,name", headers=headers, timeout=10)
                 if p_resp.status_code == 200:
                     p_data = p_resp.json().get("data", {})
-                    clause_prices_cache[pid] = {
-                        "name": p_data.get("name") or all_players_db.get(str(pid), {}).get("name", f"Jugador {pid}"),
-                        "prices": {str(x[0]): x[1] for x in p_data.get("prices", [])}
-                    }
+                    p_name = p_data.get("name") or all_players_db.get(str_pid, {}).get("name", f"Jugador {str_pid}")
+                    full_prices = {str(x[0]): x[1] for x in p_data.get("prices", [])}
+                    entry = market_prices_cache.setdefault(str_pid, {"name": p_name, "prices": {}})
+                    entry["name"] = p_name
+                    sorted_dates = sorted(int(k) for k in full_prices.keys()) if full_prices else []
+                    for rd in ref_dates:
+                        mv = full_prices.get(rd)
+                        if not mv and rd == today_madrid_yymmdd:
+                            mv = all_players_db.get(str_pid, {}).get("price")
+                        if not mv and sorted_dates:
+                            closest = str(min(sorted_dates, key=lambda d: abs(d - int(rd))))
+                            mv = full_prices.get(closest)
+                        if mv:
+                            entry["prices"][rd] = mv
+                    cache_updated = True
+                time.sleep(0.02)
             except Exception as e:
-                log(f"Aviso descargando historico de precios para jugador {pid}: {e}")
+                log(f"Aviso descargando historico de precios para jugador {str_pid}: {e}")
 
-        today_madrid_yymmdd = datetime.now(MADRID_TZ).strftime("%y%m%d")
-        evaluated_clauses = []
-        for c in clause_events:
-            pid = c["playerId"]
-            amt = c["amount"]
-            dt_madrid = datetime.fromtimestamp(c["date"], tz=MADRID_TZ)
-            # Biwenger actualiza valores de mercado a las 07:00 hora peninsular
-            ref_dt = dt_madrid - timedelta(days=1) if dt_madrid.hour < 7 else dt_madrid
-            ref_yymmdd = ref_dt.strftime("%y%m%d")
+    if cache_updated:
+        try:
+            with open(MARKET_PRICES_CACHE_FILE, "w", encoding="utf-8") as f:
+                json.dump(market_prices_cache, f, ensure_ascii=False)
+        except Exception as e:
+            log(f"Aviso guardando cache de precios: {e}")
 
-            p_cached = clause_prices_cache.get(pid, {})
-            p_name = p_cached.get("name") or all_players_db.get(str(pid), {}).get("name", f"Jugador {pid}")
-            prices_map = p_cached.get("prices", {})
+    def resolve_purchase_info(p):
+        str_pid = str(p["playerId"])
+        p_cached = market_prices_cache.get(str_pid, {})
+        p_name = p_cached.get("name") or all_players_db.get(str_pid, {}).get("name", f"Jugador {str_pid}")
+        mv = p_cached.get("prices", {}).get(p["refYymmdd"])
+        if not mv:
+            mv = all_players_db.get(str_pid, {}).get("price", p["amount"])
+        if p["kind"] == "market" and p["amount"] < mv:
+            mv = p["amount"]
+        overpay = p["amount"] - mv
+        return {
+            "playerId": p["playerId"],
+            "playerName": p_name,
+            "buyerName": p["buyerName"],
+            "sellerName": p["sellerName"],
+            "amount": p["amount"],
+            "marketValue": mv,
+            "overpay": overpay,
+            "date": p["dateStr"],
+            "kind": p["kind"]
+        }
 
-            mv = prices_map.get(ref_yymmdd)
-            if not mv and ref_yymmdd == today_madrid_yymmdd:
-                mv = all_players_db.get(str(pid), {}).get("price")
-            if not mv and prices_map:
-                sorted_dates = sorted(int(k) for k in prices_map.keys())
-                closest = str(min(sorted_dates, key=lambda d: abs(d - int(ref_yymmdd))))
-                mv = prices_map.get(closest)
-            if not mv:
-                mv = all_players_db.get(str(pid), {}).get("price", amt)
+    fichaje_record = None
+    if all_purchases:
+        best_total = max(all_purchases, key=lambda x: (x["amount"], x["date"]))
+        fichaje_record = resolve_purchase_info(best_total)
 
-            overpay = amt - mv
-            evaluated_clauses.append({
-                "playerId": pid,
-                "playerName": p_name,
-                "buyerName": c["buyerName"],
-                "sellerName": c["sellerName"],
-                "amount": amt,
-                "marketValue": mv,
-                "overpay": overpay,
-                "date": dt_madrid.strftime("%Y-%m-%d")
-            })
+    market_bids = [resolve_purchase_info(p) for p in all_purchases if p["kind"] == "market"]
+    puja_record = max(market_bids, key=lambda x: (x["overpay"], x["amount"])) if market_bids else None
 
-        if evaluated_clauses:
-            el_clausulazo = max(evaluated_clauses, key=lambda x: (x["overpay"], x["amount"]))
+    clause_ops = [resolve_purchase_info(p) for p in all_purchases if p["kind"] == "clause"]
+    el_clausulazo = max(clause_ops, key=lambda x: (x["overpay"], x["amount"])) if clause_ops else None
 
     best_talisman = max(all_league_players, key=lambda p: (p["points"], p["price"])) if all_league_players else None
     capitan_general = None
@@ -535,6 +602,24 @@ def main():
                 "description": "Mánager más fiel a su equipo (menos fichajes en el mercado)",
                 "manager": el_inmovilista["name"] if el_inmovilista else "-",
                 "value": f"{el_inmovilista['transfersCount']} fichajes" if el_inmovilista else "-"
+            },
+            "fichajeRecord": {
+                "title": "El Fichaje Récord",
+                "badge": "💰",
+                "description": "Fichaje más caro pagado en total en la liga",
+                "player": fichaje_record["playerName"] if fichaje_record else "-",
+                "manager": fichaje_record["buyerName"] if fichaje_record else "-",
+                "value": f"{fichaje_record['amount']:,} €".replace(",", ".") if fichaje_record else "-"
+            },
+            "pujaRecord": {
+                "title": "La Puja Récord",
+                "badge": "🔨",
+                "description": "Puja más alta pagada en el mercado sobre el valor de mercado",
+                "player": puja_record["playerName"] if puja_record else "-",
+                "manager": puja_record["buyerName"] if puja_record else "-",
+                "paid": f"{puja_record['amount']:,} €".replace(",", ".") if puja_record else "-",
+                "marketValue": f"{puja_record['marketValue']:,} €".replace(",", ".") if puja_record else "-",
+                "value": f"{'+' if puja_record['overpay'] >= 0 else ''}{puja_record['overpay']:,} €".replace(",", ".") if puja_record else "-"
             },
             "elClausulazo": {
                 "title": "El Clausulazo",

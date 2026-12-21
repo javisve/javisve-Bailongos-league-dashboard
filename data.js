@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-21T18:58:32.793479+00:00",
+  "updatedAt": "2026-12-21T19:08:46.275206+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -4154,6 +4154,24 @@ window.BIWENGER_COMMUNITY_DATA = {
       "description": "Mánager más fiel a su equipo (menos fichajes en el mercado)",
       "manager": "Cornellius",
       "value": "17 fichajes"
+    },
+    "fichajeRecord": {
+      "title": "El Fichaje Récord",
+      "badge": "💰",
+      "description": "Fichaje más caro pagado en total en la liga",
+      "player": "Yamal",
+      "manager": "Deportivo de la Cogorza",
+      "value": "25.500.000 €"
+    },
+    "pujaRecord": {
+      "title": "La Puja Récord",
+      "badge": "🔨",
+      "description": "Puja más alta pagada en el mercado sobre el valor de mercado",
+      "player": "Gerard Martín",
+      "manager": "Recreativo de Juerga",
+      "paid": "11.173.180 €",
+      "marketValue": "5.850.000 €",
+      "value": "+5.323.180 €"
     },
     "elClausulazo": {
       "title": "El Clausulazo",

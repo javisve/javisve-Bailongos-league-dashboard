@@ -45,7 +45,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json data.js competitions_cache.json || true
+          git add data.json data.js competitions_cache.json market_prices_cache.json || true
           git commit -m "Auto-update: Datos de la liga Biwenger [skip ci]" || echo "No changes to commit"
           git push || echo "No changes to push"
 
