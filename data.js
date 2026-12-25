@@ -1,11 +1,11 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-24T14:49:31.840527+00:00",
+  "updatedAt": "2026-12-25T03:03:20.081377+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
     "totalManagers": 8,
-    "totalPlayersOwned": 134,
-    "totalMarketValue": 818700000
+    "totalPlayersOwned": 133,
+    "totalMarketValue": 818530000
   },
   "standings": [
     {
@@ -466,10 +466,10 @@ window.BIWENGER_COMMUNITY_DATA = {
       "icon": "https://cdn.biwenger.com/i/u/14296207.png",
       "position": 2,
       "points": 1114,
-      "squadValue": 117740000,
-      "playerCount": 20,
-      "avgPointsPerPlayer": 55.7,
-      "transfersCount": 65,
+      "squadValue": 117570000,
+      "playerCount": 19,
+      "avgPointsPerPlayer": 58.63,
+      "transfersCount": 66,
       "dominantClub": {
         "name": "Betis",
         "count": 3
@@ -849,35 +849,6 @@ window.BIWENGER_COMMUNITY_DATA = {
           "statusInfo": null,
           "ptsPerMillion": 10.79,
           "negativeMatches": 1,
-          "ownerId": 14296207,
-          "ownerName": "Ajax Pino"
-        },
-        {
-          "id": 27994,
-          "name": "Diego López",
-          "slug": "diego-lopez-2",
-          "photoUrl": "https://cdn.biwenger.com/i/p/27994.png",
-          "teamId": 18,
-          "teamName": "Valencia",
-          "positionId": 4,
-          "positionName": "Delantero",
-          "positionShort": "DL",
-          "price": 170000,
-          "priceIncrement": 0,
-          "purchasePrice": 170000,
-          "purchaseDate": 1793772435,
-          "points": 0,
-          "fitness": [
-            "doubt",
-            "injured",
-            "injured",
-            "injured",
-            "injured"
-          ],
-          "status": "doubt",
-          "statusInfo": "Rotura del ligamento cruzado anterior de la rodilla derecha.",
-          "ptsPerMillion": 0.0,
-          "negativeMatches": 0,
           "ownerId": 14296207,
           "ownerName": "Ajax Pino"
         },
@@ -1575,8 +1546,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             14,
             2
           ],
-          "status": "ok",
-          "statusInfo": null,
+          "status": "doubt",
+          "statusInfo": "Condropatia de su rodilla derecha.",
           "ptsPerMillion": 17.35,
           "negativeMatches": 0,
           "ownerId": 14295466,
@@ -4665,35 +4636,6 @@ window.BIWENGER_COMMUNITY_DATA = {
       "ownerName": "Ajax Pino"
     },
     {
-      "id": 27994,
-      "name": "Diego López",
-      "slug": "diego-lopez-2",
-      "photoUrl": "https://cdn.biwenger.com/i/p/27994.png",
-      "teamId": 18,
-      "teamName": "Valencia",
-      "positionId": 4,
-      "positionName": "Delantero",
-      "positionShort": "DL",
-      "price": 170000,
-      "priceIncrement": 0,
-      "purchasePrice": 170000,
-      "purchaseDate": 1793772435,
-      "points": 0,
-      "fitness": [
-        "doubt",
-        "injured",
-        "injured",
-        "injured",
-        "injured"
-      ],
-      "status": "doubt",
-      "statusInfo": "Rotura del ligamento cruzado anterior de la rodilla derecha.",
-      "ptsPerMillion": 0.0,
-      "negativeMatches": 0,
-      "ownerId": 14296207,
-      "ownerName": "Ajax Pino"
-    },
-    {
       "id": 15568,
       "name": "Vinícius Jr",
       "slug": "vinicius-junior",
@@ -4721,6 +4663,35 @@ window.BIWENGER_COMMUNITY_DATA = {
       "negativeMatches": 0,
       "ownerId": 14295893,
       "ownerName": "Recreativo de Juerga"
+    },
+    {
+      "id": 19577,
+      "name": "Mbappé",
+      "slug": "mbappe",
+      "photoUrl": "https://cdn.biwenger.com/i/p/19577.png",
+      "teamId": 15,
+      "teamName": "Real Madrid",
+      "positionId": 4,
+      "positionName": "Delantero",
+      "positionShort": "DL",
+      "price": 27320000,
+      "priceIncrement": 110000,
+      "purchasePrice": 24350000,
+      "purchaseDate": 1792213500,
+      "points": 171,
+      "fitness": [
+        13,
+        9,
+        2,
+        4,
+        9
+      ],
+      "status": "warned",
+      "statusInfo": null,
+      "ptsPerMillion": 6.26,
+      "negativeMatches": 0,
+      "ownerId": 14296022,
+      "ownerName": "Los intocables de Javi"
     }
   ],
   "dreamTeam": {
