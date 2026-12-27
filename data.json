@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T14:08:58.914050+00:00",
+  "updatedAt": "2026-12-27T02:32:38.725256+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
     "totalManagers": 8,
-    "totalPlayersOwned": 135,
-    "totalMarketValue": 832710000
+    "totalPlayersOwned": 131,
+    "totalMarketValue": 826720000
   },
   "standings": [
     {
@@ -2564,10 +2564,10 @@
       "icon": "https://cdn.biwenger.com/icons/13.png",
       "position": 6,
       "points": 909,
-      "squadValue": 93490000,
-      "playerCount": 20,
-      "avgPointsPerPlayer": 45.45,
-      "transfersCount": 95,
+      "squadValue": 87500000,
+      "playerCount": 16,
+      "avgPointsPerPlayer": 56.81,
+      "transfersCount": 99,
       "dominantClub": {
         "name": "Barcelona",
         "count": 6
@@ -2598,35 +2598,6 @@
           "status": "ok",
           "statusInfo": null,
           "ptsPerMillion": 10.88,
-          "negativeMatches": 0,
-          "ownerId": 14319257,
-          "ownerName": "Al Bajad Mamad"
-        },
-        {
-          "id": 742,
-          "name": "Kike García",
-          "slug": "kike-garcia",
-          "photoUrl": "https://cdn.biwenger.com/i/p/742.png",
-          "teamId": 7,
-          "teamName": "Espanyol",
-          "positionId": 4,
-          "positionName": "Delantero",
-          "positionShort": "DL",
-          "price": 350000,
-          "priceIncrement": 0,
-          "purchasePrice": 350010,
-          "purchaseDate": 1797919552,
-          "points": 0,
-          "fitness": [
-            "doubt",
-            "doubt",
-            "injured",
-            "injured",
-            "injured"
-          ],
-          "status": "doubt",
-          "statusInfo": "Lesión en el tendón del bíceps femoral.",
-          "ptsPerMillion": 0.0,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -2922,35 +2893,6 @@
           "ownerName": "Al Bajad Mamad"
         },
         {
-          "id": 32629,
-          "name": "Marc Casadó",
-          "slug": "marc-casado",
-          "photoUrl": "https://cdn.biwenger.com/i/p/32629.png",
-          "teamId": 6,
-          "teamName": "Deportivo",
-          "positionId": 3,
-          "positionName": "Centrocampista",
-          "positionShort": "MC",
-          "price": 2470000,
-          "priceIncrement": -20000,
-          "purchasePrice": 1490000,
-          "purchaseDate": 1793599504,
-          "points": 32,
-          "fitness": [
-            3,
-            3,
-            5,
-            5,
-            3
-          ],
-          "status": "ok",
-          "statusInfo": null,
-          "ptsPerMillion": 12.96,
-          "negativeMatches": 0,
-          "ownerId": 14319257,
-          "ownerName": "Al Bajad Mamad"
-        },
-        {
           "id": 34527,
           "name": "Dani Olmo",
           "slug": "dani-olmo",
@@ -2975,35 +2917,6 @@
           "status": "ok",
           "statusInfo": null,
           "ptsPerMillion": 8.08,
-          "negativeMatches": 0,
-          "ownerId": 14319257,
-          "ownerName": "Al Bajad Mamad"
-        },
-        {
-          "id": 35171,
-          "name": "Peio Canales",
-          "slug": "peio-canales",
-          "photoUrl": "https://cdn.biwenger.com/i/p/35171.png",
-          "teamId": 1,
-          "teamName": "Athletic",
-          "positionId": 3,
-          "positionName": "Centrocampista",
-          "positionShort": "MC",
-          "price": 1670000,
-          "priceIncrement": -10000,
-          "purchasePrice": 1930010,
-          "purchaseDate": 1789794655,
-          "points": 54,
-          "fitness": [
-            3,
-            3,
-            2,
-            5,
-            3
-          ],
-          "status": "ok",
-          "statusInfo": null,
-          "ptsPerMillion": 32.34,
           "negativeMatches": 0,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
@@ -3121,35 +3034,6 @@
           "statusInfo": "Esguince del ligamento lateral interno de la rodilla izquierda. Retorno estimado: Mediados de Enero.",
           "ptsPerMillion": 31.73,
           "negativeMatches": 0,
-          "ownerId": 14319257,
-          "ownerName": "Al Bajad Mamad"
-        },
-        {
-          "id": 43282,
-          "name": "Audero",
-          "slug": "emil-audero",
-          "photoUrl": "https://cdn.biwenger.com/i/p/43282.png",
-          "teamId": 70,
-          "teamName": "Rayo Vallecano",
-          "positionId": 1,
-          "positionName": "Portero",
-          "positionShort": "PT",
-          "price": 1500000,
-          "priceIncrement": -10000,
-          "purchasePrice": 1550010,
-          "purchaseDate": 1795932362,
-          "points": 54,
-          "fitness": [
-            4,
-            7,
-            -1,
-            4,
-            7
-          ],
-          "status": "ok",
-          "statusInfo": null,
-          "ptsPerMillion": 36.0,
-          "negativeMatches": 1,
           "ownerId": 14319257,
           "ownerName": "Al Bajad Mamad"
         }
@@ -4636,35 +4520,6 @@
       "ownerName": "Recreativo de Juerga"
     },
     {
-      "id": 742,
-      "name": "Kike García",
-      "slug": "kike-garcia",
-      "photoUrl": "https://cdn.biwenger.com/i/p/742.png",
-      "teamId": 7,
-      "teamName": "Espanyol",
-      "positionId": 4,
-      "positionName": "Delantero",
-      "positionShort": "DL",
-      "price": 350000,
-      "priceIncrement": 0,
-      "purchasePrice": 350010,
-      "purchaseDate": 1797919552,
-      "points": 0,
-      "fitness": [
-        "doubt",
-        "doubt",
-        "injured",
-        "injured",
-        "injured"
-      ],
-      "status": "doubt",
-      "statusInfo": "Lesión en el tendón del bíceps femoral.",
-      "ptsPerMillion": 0.0,
-      "negativeMatches": 0,
-      "ownerId": 14319257,
-      "ownerName": "Al Bajad Mamad"
-    },
-    {
       "id": 12087,
       "name": "Diego Conde",
       "slug": "diego-conde",
@@ -4750,6 +4605,35 @@
       "negativeMatches": 0,
       "ownerId": 14296022,
       "ownerName": "Los intocables de Javi"
+    },
+    {
+      "id": 34557,
+      "name": "Julián Alvarez",
+      "slug": "j-alvarez",
+      "photoUrl": "https://cdn.biwenger.com/i/p/34557.png",
+      "teamId": 2,
+      "teamName": "Atlético",
+      "positionId": 4,
+      "positionName": "Delantero",
+      "positionShort": "DL",
+      "price": 10960000,
+      "priceIncrement": 0,
+      "purchasePrice": 6681000,
+      "purchaseDate": 1791176765,
+      "points": 69,
+      "fitness": [
+        "injured",
+        null,
+        5,
+        4,
+        13
+      ],
+      "status": "ok",
+      "statusInfo": null,
+      "ptsPerMillion": 6.3,
+      "negativeMatches": 0,
+      "ownerId": 14296207,
+      "ownerName": "Ajax Pino"
     }
   ],
   "dreamTeam": {
