@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2026-12-27T14:31:31.992310+00:00",
+  "updatedAt": "2026-12-28T02:50:59.851593+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
