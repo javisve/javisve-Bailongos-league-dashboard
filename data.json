@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:45:08.942296+00:00",
+  "updatedAt": "2026-12-29T04:38:23.452317+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -2010,8 +2010,8 @@
             3,
             1
           ],
-          "status": "doubt",
-          "statusInfo": "Hiperextensión en su rodilla derecha.",
+          "status": "warned",
+          "statusInfo": null,
           "ptsPerMillion": 27.65,
           "negativeMatches": 0,
           "ownerId": 14295466,
