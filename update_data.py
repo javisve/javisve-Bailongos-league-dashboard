@@ -44,10 +44,26 @@ def load_credentials():
 
 def login(email, password):
     url = f"{BASE_URL}/auth/login"
-    resp = requests.post(url, json={"email": email, "password": password}, headers={"Content-Type": "application/json"}, timeout=15)
-    if resp.status_code == 200:
-        return resp.json().get("token")
-    raise Exception(f"Login fallido ({resp.status_code}): {resp.text}")
+    headers = {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "X-Version": get_biwenger_version(),
+        "X-Lang": "es",
+        "Origin": "https://biwenger.as.com",
+        "Referer": "https://biwenger.as.com/",
+    }
+    last_err = None
+    for attempt in range(3):
+        try:
+            resp = requests.post(url, json={"email": email, "password": password}, headers=headers, timeout=15)
+            if resp.status_code == 200:
+                return resp.json().get("token")
+            last_err = f"Login fallido ({resp.status_code}): {resp.text}"
+        except Exception as e:
+            last_err = f"Error de red en login: {e}"
+        if attempt < 2:
+            time.sleep(2 * (attempt + 1))
+    raise Exception(last_err)
 
 _biwenger_version = None
 
@@ -69,8 +85,11 @@ def get_biwenger_version():
 def get_headers(token, league_id=None, user_id=None):
     h = {
         "Authorization": f"Bearer {token}",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "X-Version": get_biwenger_version(),
-        "X-Lang": "es"
+        "X-Lang": "es",
+        "Origin": "https://biwenger.as.com",
+        "Referer": "https://biwenger.as.com/",
     }
     if league_id:
         h["X-League"] = str(league_id)
