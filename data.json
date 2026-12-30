@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:51:44.493135+00:00",
+  "updatedAt": "2026-12-30T15:04:44.283242+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -190,8 +190,8 @@
             3,
             10
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias con la máscara.",
+          "status": "ok",
+          "statusInfo": null,
           "ptsPerMillion": 13.79,
           "negativeMatches": 0,
           "ownerId": 14295893,
@@ -1836,8 +1836,8 @@
             2,
             4
           ],
-          "status": "doubt",
-          "statusInfo": "Baja en el entrenamiento.",
+          "status": "ok",
+          "statusInfo": null,
           "ptsPerMillion": 18.61,
           "negativeMatches": 0,
           "ownerId": 14295466,
@@ -2097,8 +2097,8 @@
             5,
             5
           ],
-          "status": "doubt",
-          "statusInfo": "Molestias musculares.",
+          "status": "ok",
+          "statusInfo": null,
           "ptsPerMillion": 16.1,
           "negativeMatches": 1,
           "ownerId": 14295466,
