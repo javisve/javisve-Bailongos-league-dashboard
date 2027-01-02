@@ -1,5 +1,5 @@
 window.BIWENGER_COMMUNITY_DATA = {
-  "updatedAt": "2027-01-01T15:48:10.443581+00:00",
+  "updatedAt": "2027-01-02T03:27:33.614476+00:00",
   "league": {
     "id": 2178947,
     "name": "Bailongos League",
@@ -1778,8 +1778,8 @@ window.BIWENGER_COMMUNITY_DATA = {
             2,
             4
           ],
-          "status": "ok",
-          "statusInfo": null,
+          "status": "injured",
+          "statusInfo": "Molestias musculares. Retorno estimado: Principios de Enero.",
           "ptsPerMillion": 19.04,
           "negativeMatches": 0,
           "ownerId": 14295466,
